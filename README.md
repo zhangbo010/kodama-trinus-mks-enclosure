@@ -4,6 +4,8 @@ MKS Robin TFT35 嵌在两根 Z 立柱之间，触摸面与一体顶盖齐平。�
 
 [打印与装配指南](KX免支撑摆盘-V7/打印与装配说明.md)　·　[下载 Kobra X 双盘 3MF](KX免支撑摆盘-V7/KX-V7-双盘完整工程.3mf?raw=true)　·　[六件 STEP](KX免支撑摆盘-V7/V7-六件外壳.step?raw=true)　·　[分件 STL](KX免支撑摆盘-V7/STL)
 
+另有 [琢美 3000 软轴 CNC 支线](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc/dremel-3000-flex)，包含替换挤出总成的 PA6‑CF 滑块直装夹座、试配片和独立摆盘，当前供断电试装。
+
 ## V7 完整装配
 
 | 整机前上方 · 柱顶嵌屏 | 后上方 · 合盖与插口 |
