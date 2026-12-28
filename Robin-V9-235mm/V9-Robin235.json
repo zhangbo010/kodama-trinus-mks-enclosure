@@ -1,0 +1,732 @@
+[
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "name": "One-piece cover perimeter"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -117.5,
+     -27.5
+    ],
+    [
+     -70,
+     -27.5
+    ],
+    [
+     -58,
+     -31.48
+    ],
+    [
+     58,
+     -31.48
+    ],
+    [
+     70,
+     -27.5
+    ],
+    [
+     117.5,
+     -27.5
+    ],
+    [
+     117.5,
+     27.5
+    ],
+    [
+     71,
+     27.5
+    ],
+    [
+     58,
+     35.5
+    ],
+    [
+     -58,
+     35.5
+    ],
+    [
+     -71,
+     27.5
+    ],
+    [
+     -117.5,
+     27.5
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Continuous top skin",
+   "distance": 2.4,
+   "operation": "new",
+   "body_name": "FullWidthTop"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "FullWidthTop",
+   "radius": 1.5,
+   "edges": [
+    [
+     -117.5,
+     -27.5,
+     1.2
+    ],
+    [
+     117.5,
+     -27.5,
+     1.2
+    ],
+    [
+     117.5,
+     27.5,
+     1.2
+    ],
+    [
+     -117.5,
+     27.5,
+     1.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "FullWidthTop",
+   "radius": 4,
+   "edges": [
+    [
+     -70,
+     -27.5,
+     1.2
+    ],
+    [
+     -58,
+     -31.48,
+     1.2
+    ],
+    [
+     58,
+     -31.48,
+     1.2
+    ],
+    [
+     70,
+     -27.5,
+     1.2
+    ],
+    [
+     71,
+     27.5,
+     1.2
+    ],
+    [
+     58,
+     35.5,
+     1.2
+    ],
+    [
+     -58,
+     35.5,
+     1.2
+    ],
+    [
+     -71,
+     27.5,
+     1.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "FullWidthTop",
+   "name": "Continuous touch-panel edge bevel",
+   "edges": [
+    [
+     0,
+     -31.48,
+     2.4
+    ]
+   ],
+   "distance": 1.05,
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Screen carrier locating rim",
+   "corner": [
+    -57.32,
+    -31.48,
+    -2.2
+   ],
+   "length": 114.64,
+   "width": 66.98,
+   "height": 2.25,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Flush glass aperture",
+   "corner": [
+    -44.75,
+    -26.4,
+    -3
+   ],
+   "length": 86.7,
+   "width": 57.2,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance above spindle end",
+   "base": [
+    -90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    -103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    -77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance above spindle end",
+   "base": [
+    90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    -52.6,
+    -26.3,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    -52.6,
+    -26.3,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    -52.6,
+    30.7,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    -52.6,
+    30.7,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    49.4,
+    -26.3,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    49.4,
+    -26.3,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    49.4,
+    30.7,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    49.4,
+    30.7,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Left drop-in locating boss",
+   "corner": [
+    -117.5,
+    -15.9,
+    -5.6
+   ],
+   "length": 4.4,
+   "width": 16.8,
+   "height": 5.8,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Left boss corner radii",
+   "body": "FullWidthTop",
+   "radius": 1.2,
+   "edges": [
+    [
+     -117.5,
+     -15.9,
+     -2.7
+    ],
+    [
+     -117.5,
+     0.9,
+     -2.7
+    ],
+    [
+     -113.1,
+     -15.9,
+     -2.7
+    ],
+    [
+     -113.1,
+     0.9,
+     -2.7
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Left 45 degree entry",
+   "body": "FullWidthTop",
+   "distance": 0.9,
+   "edges": [
+    [
+     -113.1,
+     -7.5,
+     -5.6
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Right drop-in locating boss",
+   "corner": [
+    113.1,
+    -15.9,
+    -5.6
+   ],
+   "length": 4.4,
+   "width": 16.8,
+   "height": 5.8,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Right boss corner radii",
+   "body": "FullWidthTop",
+   "radius": 1.2,
+   "edges": [
+    [
+     113.1,
+     -15.9,
+     -2.7
+    ],
+    [
+     113.1,
+     0.9,
+     -2.7
+    ],
+    [
+     117.5,
+     -15.9,
+     -2.7
+    ],
+    [
+     117.5,
+     0.9,
+     -2.7
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Right 45 degree entry",
+   "body": "FullWidthTop",
+   "distance": 0.9,
+   "edges": [
+    [
+     113.1,
+     -7.5,
+     -5.6
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "FullWidthTop"
+   ],
+   "color": "#296D81"
+  }
+ },
+ {
+  "command": "view.save",
+  "params": {
+   "name": "01  双侧定位凸台 · 仰视",
+   "camera": {
+    "target": [
+     0,
+     0,
+     -1
+    ],
+    "yaw": -0.17,
+    "pitch": -1.03,
+    "distance": 414,
+    "fov": 0.56,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "view.save",
+  "params": {
+   "name": "02  右凸台 · 斜面导入",
+   "camera": {
+    "target": [
+     110,
+     -7.5,
+     -1.7
+    ],
+    "yaw": -0.64,
+    "pitch": -0.58,
+    "distance": 61,
+    "fov": 0.56,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "view.save",
+  "params": {
+   "name": "03  235 mm · 顶面",
+   "camera": {
+    "target": [
+     0,
+     0,
+     1
+    ],
+    "yaw": 0,
+    "pitch": 1.56,
+    "distance": 435,
+    "fov": 0.56,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "view.set_home",
+  "params": {
+   "camera": {
+    "target": [
+     0,
+     0,
+     -1
+    ],
+    "yaw": -0.17,
+    "pitch": -1.03,
+    "distance": 414,
+    "fov": 0.56,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "inspect.interference",
+  "params": {}
+ }
+]

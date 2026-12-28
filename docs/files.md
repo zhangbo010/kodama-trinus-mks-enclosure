@@ -6,6 +6,22 @@
 
 The .sc files open in SolidCraft. Use STEP for solid exchange. Some STL files are frame references. Slice 3MF files for your machine and material. File names retain the original Chinese so you can match them to the downloaded folders.
 
+## V9
+
+Installation failure on V8 led to a drop-in cover. [Fit guide and 3MF choices](../Robin-V9-235mm/README.md)
+
+**SC**　[V9-Assembly.sc](../Robin-V9-235mm/V9-Assembly.sc) · [V9-FitGauge235.sc](../Robin-V9-235mm/V9-FitGauge235.sc) · [V9-Robin235.sc](../Robin-V9-235mm/V9-Robin235.sc) · [V9-Six.sc](../Robin-V9-235mm/V9-Six.sc)
+
+**STEP**　[V9-FitGauge235.step](../Robin-V9-235mm/V9-FitGauge235.step) · [V9-Robin235.step](../Robin-V9-235mm/V9-Robin235.step) · [V9-Six.step](../Robin-V9-235mm/V9-Six.step)
+
+**3MF**　[V9-KX-六件双盘.3mf](../Robin-V9-235mm/V9-KX-六件双盘.3mf) · [V9-KX-只换盖板.3mf](../Robin-V9-235mm/V9-KX-只换盖板.3mf) · [V9-KX-换盖与试配.3mf](../Robin-V9-235mm/V9-KX-换盖与试配.3mf) · [V9-KX-试配条.3mf](../Robin-V9-235mm/V9-KX-试配条.3mf)
+
+**PNG**　[V9-Fit.png](../Robin-V9-235mm/V9-Fit.png) · [V9-Top.png](../Robin-V9-235mm/V9-Top.png) · [V9-Underside.png](../Robin-V9-235mm/V9-Underside.png)
+
+**JSON**　[V9-Robin235.json](../Robin-V9-235mm/V9-Robin235.json) · [V9-Six.json](../Robin-V9-235mm/V9-Six.json)
+
+**STL**　[CableDuct.stl](../Robin-V9-235mm/STL/CableDuct.stl) · [DisplayTray.stl](../Robin-V9-235mm/STL/DisplayTray.stl) · [FitGauge235.stl](../Robin-V9-235mm/STL/FitGauge235.stl) · [FullWidthTop.stl](../Robin-V9-235mm/STL/FullWidthTop.stl) · [RearChassis.stl](../Robin-V9-235mm/STL/RearChassis.stl) · [RearCover.stl](../Robin-V9-235mm/STL/RearCover.stl) · [RibbonServiceCheek.stl](../Robin-V9-235mm/STL/RibbonServiceCheek.stl)
+
 ## R8.1
 
 **SC**　[R8-原机架与上出软轴.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-原机架与上出软轴.sc) · [R8-双版同图-外宽235.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-双版同图-外宽235.sc) · [R8-接线窗顶座与四压角.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-接线窗顶座与四压角.sc) · [R8-矮箱收纳.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-矮箱收纳.sc) · [R8-红米2电池仓接线检查.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-红米2电池仓接线检查.sc) · [R8-高罩完整走线.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-高罩完整走线.sc) · [R8.1-Redmi2.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Redmi2.sc) · [R8.1-Robin-Offset.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Robin-Offset.sc) · [R8.1-Robin.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Robin.sc) · [R8.1-双版完整软轴总装.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-双版完整软轴总装.sc)

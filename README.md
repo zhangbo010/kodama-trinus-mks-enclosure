@@ -64,13 +64,15 @@ The port is reserved for ordinary cleanup with the machine off. A Dyson quick-re
 
 ## Keeping the Trinus as a printer
 
-Before I drew the engraver I built a flush touchscreen into the top of the printer. The TF card and USB ports face up. A side fan and grille sit inside the rear enclosure. **[Robin V8](Robin双Z外宽235-V8)** updates the top to 235 mm. Only that outside dimension was measured. Check the column widths and rear holes before printing.
+All four V8 hooks broke while fitting the top. The **[V9 drop-in cover](Robin-V9-235mm)** uses two short bosses that locate in the outside notches. It lifts straight off. I kept the flush TFT35, upward-facing TF and USB ports, and the other five printed parts. If you already printed V8, only the cover changes.
 
-| V8 · Flush TFT35 and rear housing | V8 · Six printable parts on two plates |
+| V9 · Flush TFT35 and rear housing | V9 · Right locating boss |
 | :---: | :---: |
-| [![Robin top cover and clips](docs/renders/v8-top.png)](Robin双Z外宽235-V8/Robin顶盖与卡扣.png) | [![Kobra X plate layouts](docs/renders/v8-plates.png)](Robin双Z外宽235-V8/KX-六件摆盘.png) |
+| [![Assembled cover](Robin-V9-235mm/V9-Top.png)](Robin-V9-235mm/V9-Top.png) | [![Right boss seated in the top plate](Robin-V9-235mm/V9-Fit.png)](Robin-V9-235mm/V9-Fit.png) |
 
-[Top only](Robin双Z外宽235-V8/V8-KX只换顶盖.3mf?raw=true) · [Plate 1](Robin双Z外宽235-V8/V8-KX第1盘.3mf?raw=true) · [Plate 2](Robin双Z外宽235-V8/V8-KX第2盘.3mf?raw=true) · [Six-part STEP](Robin双Z外宽235-V8/V8-六件外壳.step?raw=true) · [Earlier V7 build guide in Chinese](KX免支撑摆盘-V7/打印与装配说明.md)
+**Print the 8 g gauge first.** The 235 mm outside span was measured. The notches still follow the reference model. V9 has passed CAD and slicing checks and awaits a physical fit test.
+
+[Gauge and cover](Robin-V9-235mm/V9-KX-换盖与试配.3mf?raw=true) · [Cover only](Robin-V9-235mm/V9-KX-只换盖板.3mf?raw=true) · [Six parts on two plates](Robin-V9-235mm/V9-KX-六件双盘.3mf?raw=true) · [Editable STEP](Robin-V9-235mm/V9-Robin235.step?raw=true) · [V8 archive](Robin双Z外宽235-V8) · [V7 guide in Chinese](KX免支撑摆盘-V7/打印与装配说明.md)
 
 ## Explore the project
 
