@@ -64,15 +64,17 @@ The port is reserved for ordinary cleanup with the machine off. A Dyson quick-re
 
 ## Keeping the Trinus as a printer
 
-All four V8 hooks broke while fitting the top. The **[V9 drop-in cover](Robin-V9-235mm)** uses two short bosses that locate in the outside notches. It lifts straight off. I kept the flush TFT35, upward-facing TF and USB ports, and the other five printed parts. If you already printed V8, only the cover changes.
+[V10 lets me remove the screen from above](Robin-V10-235mm-M3). Four M3×10 socket head screws run through the original TFT35 holes into hex nuts in the screen back. The glass sits flush. TF and USB remain accessible from above. The board housing, fan and cable duct all use M3 hardware.
 
-| V9 · Flush TFT35 and rear housing | V9 · Right locating boss |
+| V10 · 235 mm top | Front right screw and nut |
 | :---: | :---: |
-| [![Assembled cover](Robin-V9-235mm/V9-Top.png)](Robin-V9-235mm/V9-Top.png) | [![Right boss seated in the top plate](Robin-V9-235mm/V9-Fit.png)](Robin-V9-235mm/V9-Fit.png) |
+| [![Assembled top](Robin-V10-235mm-M3/V10-Top.png)](Robin-V10-235mm-M3/V10-Top.png) | [![Screen section](Robin-V10-235mm-M3/V10-Section.png)](Robin-V10-235mm-M3/V10-Section.png) |
 
-**Print the 8 g gauge first.** The 235 mm outside span was measured. The notches still follow the reference model. V9 has passed CAD and slicing checks and awaits a physical fit test.
+**Try one screw before printing the [1.64 g test corner](Robin-V10-235mm-M3/V10-KX-M3试装角.3mf?raw=true).** The TFT35 drawing shows Ø3 mm holes. Check free passage through all four. The full set needs an M3 threaded fan frame. CAD and slicing checks passed. Physical fit is pending.
 
-[Gauge and cover](Robin-V9-235mm/V9-KX-换盖与试配.3mf?raw=true) · [Cover only](Robin-V9-235mm/V9-KX-只换盖板.3mf?raw=true) · [Six parts on two plates](Robin-V9-235mm/V9-KX-六件双盘.3mf?raw=true) · [Editable STEP](Robin-V9-235mm/V9-Robin235.step?raw=true) · [V8 archive](Robin双Z外宽235-V8) · [V7 guide in Chinese](KX免支撑摆盘-V7/打印与装配说明.md)
+[Screen pair](Robin-V10-235mm-M3/V10-KX-屏幕两件.3mf?raw=true) · [Full set on two plates](Robin-V10-235mm-M3/V10-KX-六件双盘.3mf?raw=true) · [Assembly SC](Robin-V10-235mm-M3/V10-Assembly.sc?raw=true) · [Screen STEP](Robin-V10-235mm-M3/V10-Screen.step?raw=true)
+
+All four V8 hooks broke during installation. V10 retains the [V9 drop-in bosses](Robin-V9-235mm). See the [full-span gauge](Robin-V9-235mm/V9-KX-试配条.3mf?raw=true), [V8 archive](Robin双Z外宽235-V8) and [V7 guide in Chinese](KX免支撑摆盘-V7/打印与装配说明.md).
 
 ## Explore the project
 

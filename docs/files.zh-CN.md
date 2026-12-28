@@ -6,6 +6,22 @@
 
 [R8.1 双机总装](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/README.zh-CN.md) · [V8 打印机](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/main/Robin双Z外宽235-V8/README.zh-CN.md) · [合并下载](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r8.1/Trinus-235mm-R8.1-V8.zip)
 
+## V10
+
+[屏幕顶面四颗 M3，五金和装配说明](../Robin-V10-235mm-M3/README.zh-CN.md)
+
+**SC**　[Fit/Corner.sc](../Robin-V10-235mm-M3/Fit/Corner.sc) · [V10-Assembly.sc](../Robin-V10-235mm-M3/V10-Assembly.sc) · [V10-Screen.sc](../Robin-V10-235mm-M3/V10-Screen.sc) · [V10-Section.sc](../Robin-V10-235mm-M3/V10-Section.sc) · [V10-Six.sc](../Robin-V10-235mm-M3/V10-Six.sc)
+
+**STEP**　[Fit/Corner.step](../Robin-V10-235mm-M3/Fit/Corner.step) · [V10-Screen.step](../Robin-V10-235mm-M3/V10-Screen.step) · [V10-Six.step](../Robin-V10-235mm-M3/V10-Six.step)
+
+**3MF**　[V10-KX-M3试装角.3mf](../Robin-V10-235mm-M3/V10-KX-M3试装角.3mf) · [V10-KX-六件双盘.3mf](../Robin-V10-235mm-M3/V10-KX-六件双盘.3mf) · [V10-KX-屏幕两件.3mf](../Robin-V10-235mm-M3/V10-KX-屏幕两件.3mf)
+
+**PNG**　[V10-Screen.png](../Robin-V10-235mm-M3/V10-Screen.png) · [V10-Section.png](../Robin-V10-235mm-M3/V10-Section.png) · [V10-Top.png](../Robin-V10-235mm-M3/V10-Top.png) · [V10-Tray.png](../Robin-V10-235mm-M3/V10-Tray.png)
+
+**JSON**　[V10-Screen.json](../Robin-V10-235mm-M3/V10-Screen.json) · [V10-Six.json](../Robin-V10-235mm-M3/V10-Six.json)
+
+**STL**　[Fit/DisplayTray.stl](../Robin-V10-235mm-M3/Fit/DisplayTray.stl) · [Fit/FullWidthTop.stl](../Robin-V10-235mm-M3/Fit/FullWidthTop.stl) · [STL/CableDuct.stl](../Robin-V10-235mm-M3/STL/CableDuct.stl) · [STL/DisplayTray.stl](../Robin-V10-235mm-M3/STL/DisplayTray.stl) · [STL/FullWidthTop.stl](../Robin-V10-235mm-M3/STL/FullWidthTop.stl) · [STL/RearChassis.stl](../Robin-V10-235mm-M3/STL/RearChassis.stl) · [STL/RearCover.stl](../Robin-V10-235mm-M3/STL/RearCover.stl) · [STL/RibbonServiceCheek.stl](../Robin-V10-235mm-M3/STL/RibbonServiceCheek.stl)
+
 ## V9
 
 V8 安装时断钩，V9 改为无倒钩凸台定位。[试配与选盘](../Robin-V9-235mm/README.zh-CN.md)

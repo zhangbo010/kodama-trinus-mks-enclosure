@@ -1,0 +1,1726 @@
+[
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "name": "One-piece cover perimeter"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -117.5,
+     -27.5
+    ],
+    [
+     -70,
+     -27.5
+    ],
+    [
+     -58,
+     -31.48
+    ],
+    [
+     58,
+     -31.48
+    ],
+    [
+     70,
+     -27.5
+    ],
+    [
+     117.5,
+     -27.5
+    ],
+    [
+     117.5,
+     27.5
+    ],
+    [
+     71,
+     27.5
+    ],
+    [
+     58,
+     35.5
+    ],
+    [
+     -58,
+     35.5
+    ],
+    [
+     -71,
+     27.5
+    ],
+    [
+     -117.5,
+     27.5
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Continuous top skin",
+   "distance": 2.4,
+   "operation": "new",
+   "body_name": "FullWidthTop"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "FullWidthTop",
+   "radius": 1.5,
+   "edges": [
+    [
+     -117.5,
+     -27.5,
+     1.2
+    ],
+    [
+     117.5,
+     -27.5,
+     1.2
+    ],
+    [
+     117.5,
+     27.5,
+     1.2
+    ],
+    [
+     -117.5,
+     27.5,
+     1.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "FullWidthTop",
+   "radius": 4,
+   "edges": [
+    [
+     -70,
+     -27.5,
+     1.2
+    ],
+    [
+     -58,
+     -31.48,
+     1.2
+    ],
+    [
+     58,
+     -31.48,
+     1.2
+    ],
+    [
+     70,
+     -27.5,
+     1.2
+    ],
+    [
+     71,
+     27.5,
+     1.2
+    ],
+    [
+     58,
+     35.5,
+     1.2
+    ],
+    [
+     -58,
+     35.5,
+     1.2
+    ],
+    [
+     -71,
+     27.5,
+     1.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "FullWidthTop",
+   "name": "Continuous touch-panel edge bevel",
+   "edges": [
+    [
+     0,
+     -31.48,
+     2.4
+    ]
+   ],
+   "distance": 0.55,
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Screen carrier locating rim",
+   "corner": [
+    -57.32,
+    -31.48,
+    -2.2
+   ],
+   "length": 114.64,
+   "width": 66.98,
+   "height": 2.25,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Flush glass aperture",
+   "corner": [
+    -44.75,
+    -26.4,
+    -3
+   ],
+   "length": 86.7,
+   "width": 57.2,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance above spindle end",
+   "base": [
+    -90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    -103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    -77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance above spindle end",
+   "base": [
+    90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    -52.6,
+    -26.3,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.8,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 socket counterbore 6.4 x 3.2",
+   "base": [
+    -52.6,
+    -26.3,
+    -0.8
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 3.52,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    -54.300000000000004,
+    -28.975,
+    -1.0
+   ],
+   "length": 3.4,
+   "width": 5.35,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    -54.300000000000004,
+    -28.0,
+    -1.2000000000000002
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 from above",
+   "base": [
+    -52.6,
+    -26.3,
+    -3.32
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 6.0,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    -52.6,
+    30.7,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.8,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 socket counterbore 6.4 x 3.2",
+   "base": [
+    -52.6,
+    30.7,
+    -0.8
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 3.52,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    -54.300000000000004,
+    28.025,
+    -1.0
+   ],
+   "length": 3.4,
+   "width": 5.35,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    -54.300000000000004,
+    29.0,
+    -1.2000000000000002
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 from above",
+   "base": [
+    -52.6,
+    30.7,
+    -3.32
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 6.0,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    49.4,
+    -26.3,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.8,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 socket counterbore 6.4 x 3.2",
+   "base": [
+    49.4,
+    -26.3,
+    -0.8
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 3.52,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    47.699999999999996,
+    -28.975,
+    -1.0
+   ],
+   "length": 3.4,
+   "width": 5.35,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    47.699999999999996,
+    -28.0,
+    -1.2000000000000002
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 from above",
+   "base": [
+    49.4,
+    -26.3,
+    -3.32
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 6.0,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    49.4,
+    30.7,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.8,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 socket counterbore 6.4 x 3.2",
+   "base": [
+    49.4,
+    30.7,
+    -0.8
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 3.52,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    47.699999999999996,
+    28.025,
+    -1.0
+   ],
+   "length": 3.4,
+   "width": 5.35,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    47.699999999999996,
+    29.0,
+    -1.2000000000000002
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 from above",
+   "base": [
+    49.4,
+    30.7,
+    -3.32
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 6.0,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Left drop-in locating boss",
+   "corner": [
+    -117.5,
+    -15.9,
+    -5.6
+   ],
+   "length": 4.4,
+   "width": 16.8,
+   "height": 5.8,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Left boss corner radii",
+   "body": "FullWidthTop",
+   "radius": 1.2,
+   "edges": [
+    [
+     -117.5,
+     -15.9,
+     -2.7
+    ],
+    [
+     -117.5,
+     0.9,
+     -2.7
+    ],
+    [
+     -113.1,
+     -15.9,
+     -2.7
+    ],
+    [
+     -113.1,
+     0.9,
+     -2.7
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Left 45 degree entry",
+   "body": "FullWidthTop",
+   "distance": 0.9,
+   "edges": [
+    [
+     -113.1,
+     -7.5,
+     -5.6
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Right drop-in locating boss",
+   "corner": [
+    113.1,
+    -15.9,
+    -5.6
+   ],
+   "length": 4.4,
+   "width": 16.8,
+   "height": 5.8,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Right boss corner radii",
+   "body": "FullWidthTop",
+   "radius": 1.2,
+   "edges": [
+    [
+     113.1,
+     -15.9,
+     -2.7
+    ],
+    [
+     113.1,
+     0.9,
+     -2.7
+    ],
+    [
+     117.5,
+     -15.9,
+     -2.7
+    ],
+    [
+     117.5,
+     0.9,
+     -2.7
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Right 45 degree entry",
+   "body": "FullWidthTop",
+   "distance": 0.9,
+   "edges": [
+    [
+     113.1,
+     -7.5,
+     -5.6
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "FullWidthTop"
+   ],
+   "color": "#296D81"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Flat-bed screen tray",
+   "corner": [
+    -57.32,
+    -31.48,
+    -12.2
+   ],
+   "length": 114.64,
+   "width": 66.98,
+   "height": 10.0,
+   "operation": "new",
+   "body_name": "DisplayTray"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Board pocket",
+   "corner": [
+    -56.82,
+    -30.66,
+    -9.5
+   ],
+   "length": 113.32,
+   "width": 65.58,
+   "height": 9.5,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Vertical cable slot",
+   "corner": [
+    51.1,
+    -15.35,
+    -12.8
+   ],
+   "length": 5.4,
+   "width": 35.85,
+   "height": 3.7,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Nut pocket reinforcement",
+   "base": [
+    -52.6,
+    -26.3,
+    -9.62
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.3,
+   "height": 4.12,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    -52.6,
+    -26.3,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear nut AF 5.8 163 profile",
+   "plane": {
+    "origin": [
+     -52.6,
+     -26.3,
+     -12.45
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     3.3486316,
+     0.0
+    ],
+    [
+     1.6743158,
+     2.9
+    ],
+    [
+     -1.6743158,
+     2.9
+    ],
+    [
+     -3.3486316,
+     0.0
+    ],
+    [
+     -1.6743158,
+     -2.9
+    ],
+    [
+     1.6743158,
+     -2.9
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear nut AF 5.8 163",
+   "distance": 4.65,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    -54.300000000000004,
+    -29.125,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 5.65,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    -54.300000000000004,
+    -28.0,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through rear support",
+   "base": [
+    -52.6,
+    -26.3,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Nut pocket reinforcement",
+   "base": [
+    -52.6,
+    30.7,
+    -9.62
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.3,
+   "height": 4.12,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    -52.6,
+    30.7,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear nut AF 5.8 165 profile",
+   "plane": {
+    "origin": [
+     -52.6,
+     30.7,
+     -12.45
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     3.3486316,
+     0.0
+    ],
+    [
+     1.6743158,
+     2.9
+    ],
+    [
+     -1.6743158,
+     2.9
+    ],
+    [
+     -3.3486316,
+     0.0
+    ],
+    [
+     -1.6743158,
+     -2.9
+    ],
+    [
+     1.6743158,
+     -2.9
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear nut AF 5.8 165",
+   "distance": 4.65,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    -54.300000000000004,
+    27.875,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 5.65,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    -54.300000000000004,
+    29.0,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through rear support",
+   "base": [
+    -52.6,
+    30.7,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Nut pocket reinforcement",
+   "base": [
+    49.4,
+    -26.3,
+    -9.62
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.3,
+   "height": 4.12,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    49.4,
+    -26.3,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear nut AF 5.8 167 profile",
+   "plane": {
+    "origin": [
+     49.4,
+     -26.3,
+     -12.45
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     3.3486316,
+     0.0
+    ],
+    [
+     1.6743158,
+     2.9
+    ],
+    [
+     -1.6743158,
+     2.9
+    ],
+    [
+     -3.3486316,
+     0.0
+    ],
+    [
+     -1.6743158,
+     -2.9
+    ],
+    [
+     1.6743158,
+     -2.9
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear nut AF 5.8 167",
+   "distance": 4.65,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    47.699999999999996,
+    -29.125,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 5.65,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    47.699999999999996,
+    -28.0,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through rear support",
+   "base": [
+    49.4,
+    -26.3,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Nut pocket reinforcement",
+   "base": [
+    49.4,
+    30.7,
+    -9.62
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.3,
+   "height": 4.12,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    49.4,
+    30.7,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear nut AF 5.8 169 profile",
+   "plane": {
+    "origin": [
+     49.4,
+     30.7,
+     -12.45
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     3.3486316,
+     0.0
+    ],
+    [
+     1.6743158,
+     2.9
+    ],
+    [
+     -1.6743158,
+     2.9
+    ],
+    [
+     -3.3486316,
+     0.0
+    ],
+    [
+     -1.6743158,
+     -2.9
+    ],
+    [
+     1.6743158,
+     -2.9
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear nut AF 5.8 169",
+   "distance": 4.65,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 1",
+   "corner": [
+    47.699999999999996,
+    27.875,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 5.65,
+   "height": 0.28,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "0.2 mm crossed bridge 2",
+   "corner": [
+    47.699999999999996,
+    29.0,
+    -7.88
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.48000000000000004,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through rear support",
+   "base": [
+    49.4,
+    30.7,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment boss",
+   "base": [
+    -37,
+    31.6,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8,
+   "height": 4.45,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment pilot",
+   "base": [
+    -37,
+    31.6,
+    -12.42
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 6.4,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment boss",
+   "base": [
+    32,
+    31.6,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8,
+   "height": 4.45,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment pilot",
+   "base": [
+    32,
+    31.6,
+    -12.42
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 6.4,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "DisplayTray"
+   ],
+   "color": "#51676D"
+  }
+ }
+]

@@ -6,6 +6,22 @@
 
 The .sc files open in SolidCraft. Use STEP for solid exchange. Some STL files are frame references. Slice 3MF files for your machine and material. File names retain the original Chinese so you can match them to the downloaded folders.
 
+## V10
+
+[Four M3 screws from the top, hardware and installation](../Robin-V10-235mm-M3/README.md)
+
+**SC**　[Fit/Corner.sc](../Robin-V10-235mm-M3/Fit/Corner.sc) · [V10-Assembly.sc](../Robin-V10-235mm-M3/V10-Assembly.sc) · [V10-Screen.sc](../Robin-V10-235mm-M3/V10-Screen.sc) · [V10-Section.sc](../Robin-V10-235mm-M3/V10-Section.sc) · [V10-Six.sc](../Robin-V10-235mm-M3/V10-Six.sc)
+
+**STEP**　[Fit/Corner.step](../Robin-V10-235mm-M3/Fit/Corner.step) · [V10-Screen.step](../Robin-V10-235mm-M3/V10-Screen.step) · [V10-Six.step](../Robin-V10-235mm-M3/V10-Six.step)
+
+**3MF**　[V10-KX-M3试装角.3mf](../Robin-V10-235mm-M3/V10-KX-M3试装角.3mf) · [V10-KX-六件双盘.3mf](../Robin-V10-235mm-M3/V10-KX-六件双盘.3mf) · [V10-KX-屏幕两件.3mf](../Robin-V10-235mm-M3/V10-KX-屏幕两件.3mf)
+
+**PNG**　[V10-Screen.png](../Robin-V10-235mm-M3/V10-Screen.png) · [V10-Section.png](../Robin-V10-235mm-M3/V10-Section.png) · [V10-Top.png](../Robin-V10-235mm-M3/V10-Top.png) · [V10-Tray.png](../Robin-V10-235mm-M3/V10-Tray.png)
+
+**JSON**　[V10-Screen.json](../Robin-V10-235mm-M3/V10-Screen.json) · [V10-Six.json](../Robin-V10-235mm-M3/V10-Six.json)
+
+**STL**　[Fit/DisplayTray.stl](../Robin-V10-235mm-M3/Fit/DisplayTray.stl) · [Fit/FullWidthTop.stl](../Robin-V10-235mm-M3/Fit/FullWidthTop.stl) · [STL/CableDuct.stl](../Robin-V10-235mm-M3/STL/CableDuct.stl) · [STL/DisplayTray.stl](../Robin-V10-235mm-M3/STL/DisplayTray.stl) · [STL/FullWidthTop.stl](../Robin-V10-235mm-M3/STL/FullWidthTop.stl) · [STL/RearChassis.stl](../Robin-V10-235mm-M3/STL/RearChassis.stl) · [STL/RearCover.stl](../Robin-V10-235mm-M3/STL/RearCover.stl) · [STL/RibbonServiceCheek.stl](../Robin-V10-235mm-M3/STL/RibbonServiceCheek.stl)
+
 ## V9
 
 Installation failure on V8 led to a drop-in cover. [Fit guide and 3MF choices](../Robin-V9-235mm/README.md)

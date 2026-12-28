@@ -75,15 +75,17 @@
 
 在想到用它雕刻之前，我先把 MKS Robin TFT35 嵌进两根立柱之间，给 MKS Robin Nano V1.2 做了带风道的后盒。后来做 CNC，机顶那块地方就留给了红米 2。
 
-实机安装时 V8 的四个卡扣全断了。我将 **[V9 顶盖](Robin-V9-235mm/README.zh-CN.md)** 改成两侧凸台定位，顺着柱顶缺口垂直放下，向上就能取下。触屏继续与面板齐平，TF 和 USB 仍朝上。已打过 V8 的只需补盖板，其余五件沿用。
+[V10 改成从顶面拆屏](Robin-V10-235mm-M3/README.zh-CN.md)。四颗 M3×10 内六角螺钉穿过屏板原孔，锁进背托的六角螺母。触屏与顶面齐平，TF 和 USB 向上插。主板盒、风扇和线槽也统一用 M3。
 
-| V9 · 顶屏与后盒 | V9 · 右侧凸台落座 |
+| V10 · 235 mm 顶屏 | 右前角 · 螺母沉入背托 |
 | :---: | :---: |
-| [![V9 顶面](Robin-V9-235mm/V9-Top.png)](Robin-V9-235mm/V9-Top.png) | [![右柱凸台入槽](Robin-V9-235mm/V9-Fit.png)](Robin-V9-235mm/V9-Fit.png) |
+| [![Robin 顶屏](Robin-V10-235mm-M3/V10-Top.png)](Robin-V10-235mm-M3/V10-Top.png) | [![顶盖和背托剖面](Robin-V10-235mm-M3/V10-Section.png)](Robin-V10-235mm-M3/V10-Section.png) |
 
-**先打约 8 g 的试配条。** 双柱外宽 235 mm 已实测，缺口仍按参考模型。V9 已做数字装配和免支撑试切片，实机配合待验证。
+**先试穿一颗，再打印 [1.64 g 试装角](Robin-V10-235mm-M3/V10-KX-M3试装角.3mf?raw=true)。** TFT35 图纸标注 Ø3 mm，确认螺钉能徒手穿过四孔。整套需要带 M3 螺纹的兼容风扇。已完成数字装配和试切片，待实装。
 
-[试配与换盖双盘](Robin-V9-235mm/V9-KX-换盖与试配.3mf?raw=true) · [只换盖板](Robin-V9-235mm/V9-KX-只换盖板.3mf?raw=true) · [六件双盘](Robin-V9-235mm/V9-KX-六件双盘.3mf?raw=true) · [盖板 STEP](Robin-V9-235mm/V9-Robin235.step?raw=true) · [V8 存档](Robin双Z外宽235-V8/README.zh-CN.md)
+[屏幕两件](Robin-V10-235mm-M3/V10-KX-屏幕两件.3mf?raw=true) · [六件双盘](Robin-V10-235mm-M3/V10-KX-六件双盘.3mf?raw=true) · [总装 SC](Robin-V10-235mm-M3/V10-Assembly.sc?raw=true) · [屏幕 STEP](Robin-V10-235mm-M3/V10-Screen.step?raw=true)
+
+V8 的四个卡扣曾在安装时断裂。V10 沿用 [V9 的双凸台定位](Robin-V9-235mm/README.zh-CN.md)。旧版可查 [跨柱试配条](Robin-V9-235mm/V9-KX-试配条.3mf?raw=true) 和 [V8 存档](Robin双Z外宽235-V8/README.zh-CN.md)。
 
 下方保留 **V7 的 225 mm 方案**，供旧版对照。
 
