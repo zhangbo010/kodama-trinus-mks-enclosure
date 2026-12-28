@@ -6,6 +6,10 @@
 
 保留所有版本。改版时先复制需要修改的源文件，在新文件或新版本目录中编辑，并将图纸、摆盘和导出件另存到对应版本。原件保留在原路径。
 
+**当前结构定稿**　[下载 CNC R7 整套模型、图纸与摆盘](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/tag/cnc-r7) · [按迭代查看完整快照](#迭代快照)
+
+R7 沿用 Trinus 原机架和底板，2020 仅用于封箱和前门。琢美 3000 嵌在右 Z 柱背面，接头朝上。红米 2 电池仓与支承板的接线窗对齐。当前只供断电无刀试装，未实机验收。
+
 ## R7 · 红米 2 电池仓接线窗
 
 [完整装配](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-原机架与上出软轴.sc?raw=true) · [接线窗近看](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-红米2电池仓接线检查.sc?raw=true) · [只换安装板 3MF](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-KX只换安装板.3mf?raw=true) · [STEP、DXF、定位图与两盘选择](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/README.md)
@@ -86,3 +90,18 @@
 - [返回 3D 打印机 V7 主分支](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/main)
 
 机架基于 Nando65 的 Trinus virtual machine，移除原挤出头、挂板和后主控，降低横梁，补入滑块安装面、顶屏外壳及夹持组件。[机架原作](https://www.thingiverse.com/thing:3129709) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+## 迭代快照
+
+点击版本可回到当次提交的整套目录。R4 单机版单独留档，R5 作为并列设计保留。后续改动使用新文件或新目录，再新增标签，不移动旧标签。
+
+| 版本 | 内容 |
+| --- | --- |
+| [R1](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r1) | 滑块直装夹座与试配片 |
+| [R2](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r2) | 右柱侧挂与软轴走线 |
+| [R3](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r3) | 红米2与原控制器双版同图 |
+| [R4](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r4) | 小政K4内置与2020封箱双版 |
+| [R5](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r5) | 独立3030主框架方案 |
+| [R4单机](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r4-single) | 原机架、原底板与2020封箱 |
+| [R6](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r6) | 右柱背面一体嵌座、接头向上 |
+| [R7](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r7) | 红米2电池仓接线窗结构定稿 |
