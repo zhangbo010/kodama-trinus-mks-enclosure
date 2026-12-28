@@ -1,10 +1,18 @@
 # Trinus CNC · 琢美 3000 软轴夹持座
 
-拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。R6 将琢美 3000 主机竖直嵌在右 Z 柱背面，软轴接头朝上。
+拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。R6 和 R7 将琢美 3000 主机竖直嵌在右 Z 柱背面，软轴接头朝上。
 
-**设计版本**　[R1 滑块夹座](CNC-Dremel3000-PA6CF/README.md) · [R2 主机侧挂](CNC-Dremel3000-PA6CF/R2-Z侧挂/README.md) · [R3 红米 2 双版](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md) · [R4 原机架封箱](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/README.md) · [R5 型材主框](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/README.md) · [R6 柱背嵌座](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/README.md)
+**设计版本**　[R1 滑块夹座](CNC-Dremel3000-PA6CF/README.md) · [R2 主机侧挂](CNC-Dremel3000-PA6CF/R2-Z侧挂/README.md) · [R3 红米 2 双版](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md) · [R4 原机架封箱](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/README.md) · [R5 型材主框](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/README.md) · [R6 柱背嵌座](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/README.md) · [R7 电池仓接线窗](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/README.md)
 
 保留所有版本。改版时先复制需要修改的源文件，在新文件或新版本目录中编辑，并将图纸、摆盘和导出件另存到对应版本。原件保留在原路径。
+
+## R7 · 红米 2 电池仓接线窗
+
+[完整装配](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-原机架与上出软轴.sc?raw=true) · [接线窗近看](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-红米2电池仓接线检查.sc?raw=true) · [只换安装板 3MF](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-KX只换安装板.3mf?raw=true) · [STEP、DXF、定位图与两盘选择](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/README.md)
+
+在 R6 的手机安装板和后盖参考件上对齐开出 65 × 56 mm 圆角通窗，从两根 Z 柱之间接线。K4 和插头沿用电池仓占位尺寸，需核对实物。原机架、底板和柱背主机座不变。
+
+![从底面看红米 2 安装板和小政 K4 接线窗](CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/电池仓接线窗.png)
 
 ## R6 · 原机架，右 Z 柱背嵌主机与上出软轴
 
