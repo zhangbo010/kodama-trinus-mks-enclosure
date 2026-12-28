@@ -1,15 +1,49 @@
-# Trinus CNC R8 · 双 Z 实测外宽 235 mm
+**English** · [简体中文](README.zh-CN.md)
 
-[Robin 与红米双版同图](R8-双版同图-外宽235.sc) 的左机保留原 Robin 侧挂机位，顶面换成 V8。右机采用 R8 红米 2 与小政 K4，电磨位于右柱背后。为便于比较柱顶，双版图省略软轴中段。左侧为对照网格，需改顶盖时使用主项目 Robin V8 中的原生零件。
+# Trinus R8.1 · Two CNC layouts, one 235 mm frame
 
-[原机架与软轴](R8-原机架与上出软轴.sc) · [安装板 STEP](R8-只换安装板.step) · [单件 3MF](R8-KX只换安装板.3mf) · [柱顶 A4 复核图](双Z柱顶外宽235-定位复核.pdf)
+[Open both machines](R8.1-双版完整软轴总装.sc?raw=true) · [Redmi 2](R8.1-Redmi2.sc?raw=true) · [Robin](R8.1-Robin.sc?raw=true) · [Column template](双Z柱顶外宽235-定位复核.pdf)
 
-![柱顶与电磨座，隐藏软轴中段以便看清连接位置](柱顶与电磨座.png)
+![Robin with a blue cover and Redmi with an orange deck, both with complete drive shafts](r81-assembly.png)
 
-本版从 R7 复制。实测值是两根柱最外侧之间的 235 mm。按单柱 55 mm、左右对称推算，中心距为 180 mm，净宽为 125 mm。两柱在装配中各外移 5 mm，未整体缩放。中心距、扣位、柱厚与孔位仍需试配。PDF 横向按原始尺寸打印，先核对 50 mm 标尺。DXF 的轮廓用于对位。
+Open view **01** in SolidCraft for the full assembly. The two individual files open from the rear corner, with the motor on the left of the image. The table, frame, carriage and base remain in place. The 807 mm curves connect the two modeled fittings. They show the space the flexible shaft occupies.
 
-- 红米 2 顶板宽 235 mm。四个扣钩的定位边在 X = ±67.5 和 ±112.5。丝杆端部避让槽中心 X = ±90。手机、四压角和小政 K4 接线窗的装配位置不变。接线窗 65 × 56 mm，左边距顶板左端 61 mm，距左柱内缘约 6 mm。三处插头参考包络通过静态净空检查。
-- 右柱嵌座、电磨和连接螺钉同步向右移 5 mm。电磨中心 X = 90、Y = 82。孔列 X = 70、110，孔排距柱顶 27、93，沿用原单柱 40 × 66 mm 孔距假设。横梁两个连接座随柱移，保留横梁本体、原底板、工作台和前端夹座。原机底板网格仅作参考，未改孔。
-- 中心姿态按 807 mm 自由段重建软轴。285 个几何采样姿态中，中心位弯曲半径约 157.88 mm，最小约 153.25 mm。裸机、矮箱和高罩静态检查分别覆盖 29、82、98 个原生实体，未报实体干涉。精细参考网格中，电磨与嵌座存在约 0.003 mm³ 的局部重叠，尚不能确认实物装配间隙。矮箱仅展示收纳，完整走线参见高罩或裸机。未做动态、负载和试刻验证。
-- 复用旧压角可只打安装板。单件与五件 3MF 均通过 Kobra X 0.4 mm 喷嘴、0.20 mm 层高、PETG 无支撑试切片，均为 90 层，估计 48.73 g 和 62.50 g。3MF 为摆盘模型，无机器指令。安装板 STL 为打印方向，装配坐标见 STEP。柱体参考 STL 不属于打印件。
-- 原机基于 [Nando65 的 Trinus virtual machine](https://www.thingiverse.com/thing:3129709)，已修改柱距和横梁连接位置，沿用 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。其他来源与试配范围见 [R6](../R6-Z柱背嵌式主机座/README.md) 和 [R7](../R7-红米电池仓接线窗/README.md)。
+> **Unpowered fit checks only.** Remove the cutter and unplug the tool. The [225 manual](https://www.dremel.com/storage/en-us/225-02-211625-original%24pdf-120156-en-us.pdf) calls for holding the handpiece at startup and avoiding multiple bends. The clamps and routing shown here need redesign before powered use.
+
+## Which motor holder?
+
+| | Robin Nano V1.2 and TFT35 | Redmi 2 and Xiaozheng K4 |
+| --- | --- | --- |
+| Motor axis, mm | X 130, Y 82 | X 90, Y 82 |
+| Rear holes, X and depth below column top, mm | (110, 27), (110, 93), (70, 115), (70, 137) | X 70 and 110 at depths 27 and 93 |
+| Holder | [Offset SolidCraft](R8.1-Robin-Offset.sc) · [STEP](R8.1-Robin-Offset.step) | [R6 socket](../R6-Z柱背嵌式主机座/R6-一体嵌座.step) |
+| Centerline and sample table | [Path](R8.1-Robin-center.csv) · [Samples](R8.1-Robin-route.csv) | [Path](软轴中心线.csv) · [Samples](回弯半径采样.csv) |
+| Center radius / lowest of 285 sampled radii | 162.56 / 156.11 mm | 157.88 / 153.25 mm |
+
+Each machine has its own X zero halfway between the columns. Positive X points to the right when viewed from the front. The pair file places the Robin origin 440 mm to the left of the Redmi origin.
+
+![Robin controller box and offset socket](r81-robin.png)
+
+The Robin motor sits 40 mm farther out to clear the controller. The lower web starts 4 mm below the box. The socket is editable in the comparison assembly and as a separate part. The Robin enclosure is reference geometry in the paired model. Edit it in [V8](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/main/Robin双Z外宽235-V8).
+
+The 36 native solids passed the pair interference check. I checked the shaft endpoints, four offset holes and nearby mesh bodies separately. The motor tail and seat overlap by about 0.042 mm³ in the comparison mesh. The STEP surfaces make contact with zero intersection volume. This says nothing about the fit of a real motor or the strength of the offset bracket.
+
+## Redmi deck and wiring
+
+![Redmi assembly with the drive routed overhead](r81-redmi.png)
+
+The K4 board and connections occupy the battery bay. A 65 × 56 mm opening in the deck starts 61 mm from its left end, roughly 6 mm inside the left column. Three connector envelopes clear the model. Check your plugs and cable bends by hand.
+
+[Deck STEP](R8-只换安装板.step) · [Deck only](R8-KX只换安装板.3mf) · [Deck with four corners](R8-KX顶座五件.3mf) · [Wiring check](R8-红米2电池仓接线检查.sc) · [Opening dimensions](R8-安装板开窗定位.pdf)
+
+The original R8 deck fits R8.1. With a Kobra X, PETG, 0.4 mm nozzle, 0.20 mm layers and supports off, the two trial slices each had 90 layers. Estimated masses were 48.73 g for the deck and 62.50 g with the four corners. These are model plates. The offset motor holder is a separate PA6-CF design.
+
+## Measurements and earlier files
+
+Only the **235 mm outside span** was measured. Assuming 55 mm columns gives 180 mm between centers and 125 mm inside. Each column and beam pad moved out 5 mm. The four clip edges sit at X ±67.5 and ±112.5 mm. Check the holes, clips and column widths against your machine. Print the [A4 template](双Z柱顶外宽235-定位复核.pdf) landscape at 100% and verify its 50 mm scale first.
+
+[Original R8 view with the shaft middle hidden](R8-双版同图-外宽235.sc) · [Original Redmi assembly](R8-原机架与上出软轴.sc) · [Storage box](R8-矮箱收纳.sc) · [Tall cover](R8-高罩完整走线.sc) · [R7 wiring notes](../R7-红米电池仓接线窗/README.md)
+
+The earlier R8 open machine, short enclosure and tall enclosure passed static checks on 29, 82 and 98 native solids, respectively. The short enclosure depicts storage. Motion, milling and the fit of the offset variant in an enclosure remain untested.
+
+Frame adapted from [Nando65’s Trinus virtual machine](https://www.thingiverse.com/thing:3129709), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Column positions and beam pads changed. See [R6](../R6-Z柱背嵌式主机座/README.md) for motor references.

@@ -1,107 +1,103 @@
-# CNC 装配与定位图纸
+**English** · [简体中文](drawings.zh-CN.md) · [Project](../README.md)
 
-[下载带书签的 18 页合订本](Trinus-CNC-Drawings.pdf?raw=true) · [全部素材](files.md) · [过程图](gallery.md) · [项目首页](../README.md)
+# Drawings and check templates
 
-按 R2 至 R7 排列，点击图片打开对应版本的原始 PDF。前 17 页为 A3，末页为 A4。按 R7 制作时，先看第 16 至 18 页，再回到 R4 查看封箱。R5 是独立承重框架。
+[235 mm column template](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/双Z柱顶外宽235-定位复核.pdf) · [Redmi opening](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-安装板开窗定位.pdf) · [V8 top](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/main/Robin双Z外宽235-V8/双Z柱顶外宽235-定位复核.pdf)
 
-[R2](#r2) · [R3](#r3) · [R4](#r4) · [R5](#r5) · [R6](#r6) · [R7](#r7)
+Use the new templates for R8 and V8. The [18-page drawing set](Trinus-CNC-Drawings.pdf?raw=true) covers R2 to R7. Pages 1–17 are A3 and page 18 is A4. Open a thumbnail for the original revision PDF. Dimensions in those sheets predate the 235 mm measurement.
 
 ## R2
 
-[R2-装配孔位与受力.pdf](../CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf) · [本版 CAD 与清单](files.md#r2)
+[Related files](files.md#r2)
 
-### 01　右 Z 柱侧挂 / 两种装配位置
+### 01 · Two motor positions on the right Z column
 
-[![R2 右 Z 柱侧挂 / 两种装配位置](sheets/R2-1.jpg)](../CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf)
+[![01 · Two motor positions on the right Z column](sheets/R2-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf)
 
-### 02　连接板与立杆孔位 / 右柱外排
+### 02 · Rail and mounting holes on the outer row
 
-[![R2 连接板与立杆孔位 / 右柱外排](sheets/R2-2.jpg)](../CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf)
+[![02 · Rail and mounting holes on the outer row](sheets/R2-2.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf)
 
-### 03　夹座静力分析 / 刀尖沿 X 施加 10 N
+### 03 · Clamp under 10 N along X
 
-[![R2 夹座静力分析 / 刀尖沿 X 施加 10 N](sheets/R2-3.jpg)](../CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf)
+[![03 · Clamp under 10 N along X](sheets/R2-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf)
 
 ## R3
 
-[Trinus-R3-双版装配图.pdf](../CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf) · [本版 CAD 与清单](files.md#r3)
+[Related files](files.md#r3)
 
-### 04　双版总装 / 顶屏与上位机
+### 04 · Robin display and phone layouts
 
-[![R3 双版总装 / 顶屏与上位机](sheets/R3-1.jpg)](../CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf)
+[![04 · Robin display and phone layouts](sheets/R3-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf)
 
-### 05　红米 2 柱顶座 / 安装尺寸
+### 05 · Dimensions of the Redmi deck
 
-[![R3 红米 2 柱顶座 / 安装尺寸](sheets/R3-2.jpg)](../CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf)
+[![05 · Dimensions of the Redmi deck](sheets/R3-2.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf)
 
-### 06　线束走向 / 软轴与 USB 接口
+### 06 · Flexible shaft and USB routing
 
-[![R3 线束走向 / 软轴与 USB 接口](sheets/R3-3.jpg)](../CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf)
+[![06 · Flexible shaft and USB routing](sheets/R3-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf)
 
 ## R4
 
-[Trinus-R4-封箱与双版装配.pdf](../CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf) · [本版 CAD 与清单](files.md#r4)
+[Related files](files.md#r4)
 
-### 07　双版总装 / 取消前置小屏
+### 07 · Removal of the front screens
 
-[![R4 双版总装 / 取消前置小屏](sheets/R4-1.jpg)](../CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
+[![07 · Removal of the front screens](sheets/R4-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
 
-### 08　2020 槽嵌封箱 / 两种高度
+### 08 · Two heights for the 2020 enclosure
 
-[![R4 2020 槽嵌封箱 / 两种高度](sheets/R4-2.jpg)](../CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
+[![08 · Two heights for the 2020 enclosure](sheets/R4-2.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
 
-### 09　面板与孔位 / 5 mm 透明亚克力
+### 09 · 5 mm acrylic panel drawings
 
-[![R4 面板与孔位 / 5 mm 透明亚克力](sheets/R4-3.jpg)](../CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
+[![09 · 5 mm acrylic panel drawings](sheets/R4-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
 
-### 10　小政 K4 电池仓 / 戴森停机清洁接口
+### 10 · K4 battery bay and cleaning port
 
-[![R4 小政 K4 电池仓 / 戴森停机清洁接口](sheets/R4-4.jpg)](../CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
+[![10 · K4 battery bay and cleaning port](sheets/R4-4.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
 
-### 11　四槽 2020 / 亚克力入槽剖面
+### 11 · Acrylic in a four-slot 2020 profile
 
-[![R4 四槽 2020 / 亚克力入槽剖面](sheets/R4-5.jpg)](../CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
+[![11 · Acrylic in a four-slot 2020 profile](sheets/R4-5.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf)
 
 ## R5
 
-[Trinus-R5-整机结构.pdf](../CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf) · [本版 CAD 与清单](files.md#r5)
+[Related files](files.md#r5)
 
-### 12　Trinus CNC / 3030 主框总装
+### 12 · 3030 frame assembly
 
-[![R5 Trinus CNC / 3030 主框总装](sheets/R5-1.jpg)](../CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
+[![12 · 3030 frame assembly](sheets/R5-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
 
-### 13　承重路径 / 从后方看
+### 13 · Load path from the rear
 
-[![R5 承重路径 / 从后方看](sheets/R5-2.jpg)](../CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
+[![13 · Load path from the rear](sheets/R5-2.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
 
-### 14　底板俯视 / 3030 与 2020 分开安装
+### 14 · Separate 3030 and 2020 base mounts
 
-[![R5 底板俯视 / 3030 与 2020 分开安装](sheets/R5-3.jpg)](../CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
+[![14 · Separate 3030 and 2020 base mounts](sheets/R5-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
 
-### 15　2020 槽嵌封箱 / 短杆与长杆
+### 15 · Two rail lengths and covers
 
-[![R5 2020 槽嵌封箱 / 短杆与长杆](sheets/R5-4.jpg)](../CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
+[![15 · Two rail lengths and covers](sheets/R5-4.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf)
 
 ## R6
 
-[R6-柱背装配与剖面.pdf](../CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-柱背装配与剖面.pdf) · [本版 CAD 与清单](files.md#r6)
+[Related files](files.md#r6)
 
-### 16　琢美 3000 / 右 Z 柱后置嵌座
+### 16 · Rear socket for the Dremel 3000
 
-[![R6 琢美 3000 / 右 Z 柱后置嵌座](sheets/R6-1.jpg)](../CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-柱背装配与剖面.pdf)
+[![16 · Rear socket for the Dremel 3000](sheets/R6-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-柱背装配与剖面.pdf)
 
-### 17　安装基准 / 锥座与肩部限位
+### 17 · Tapered seat and shoulder stop
 
-[![R6 安装基准 / 锥座与肩部限位](sheets/R6-2.jpg)](../CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-柱背装配与剖面.pdf)
+[![17 · Tapered seat and shoulder stop](sheets/R6-2.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-柱背装配与剖面.pdf)
 
 ## R7
 
-[R7-安装板开窗定位.pdf](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-安装板开窗定位.pdf) · [本版 CAD 与清单](files.md#r7)
+[Related files](files.md#r7)
 
-### 18　红米 2 电池仓接线窗 / 安装板底视
+### 18 · Wiring cutout from below
 
-[![R7 红米 2 电池仓接线窗 / 安装板底视](sheets/R7-1.jpg)](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-安装板开窗定位.pdf)
-
-## 需要 DXF 时
-
-[双柱俯视基准](files.md#v2) · [2020 嵌板与前门](files.md#r4) · [3030 框架和接口](files.md#r5) · [电池仓开窗](files.md#r7) · [社区原后板](files.md#参考资料)
+[![18 · Wiring cutout from below](sheets/R7-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-安装板开窗定位.pdf)
