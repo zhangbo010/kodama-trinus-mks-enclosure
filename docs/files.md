@@ -253,6 +253,7 @@ R1 文件位于 CNC 根目录。该目录下的 R2 至 R7 子目录在下文各�
 | 打印和参考网格（续） | [B_RightRear.stl](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/STL/B_RightRear.stl) |
 | 图片 | [两柱间接线.png](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/两柱间接线.png) · [开窗安装板.png](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/开窗安装板.png) · [电池仓接线窗.png](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/电池仓接线窗.png) |
 | 建模命令和计算脚本 | [R7-接线窗顶座与四压角.json](../CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/R7-接线窗顶座与四压角.json) |
+| 首页效果图 | [裸机与矮箱收纳对照](renders/r7-studio.png) · [红米 2 与模拟界面](renders/r7-phone.png) |
 | 补充视图 | [R7 · 接头和线束占位近景](../docs/renders/r7-close.png) · [R7 · 接线窗底视](../docs/renders/r7-bottom.png) · [R7 · 从机后仰视开口](../docs/renders/r7-rear.png) · [R7 · 原机架与上出软轴](../docs/renders/r7-assembly.png) · [R7 · 矮箱收纳，省略软轴自由段](../docs/renders/r7-case.png) · [R7 · 高罩与完整软轴路径](../docs/renders/r7-high.png) |
 
 [回到版本目录](#全部素材)
