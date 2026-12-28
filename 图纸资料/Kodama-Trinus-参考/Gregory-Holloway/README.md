@@ -2,7 +2,7 @@
 
 By **Greg_The_Maker**, 2017-03-24. Licence: [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) ("Creative Commons - Attribution - Share Alike" on Thingiverse, which gives no version). Source: [thing 2179027](https://www.thingiverse.com/thing:2179027).
 
-![Kodama Trinus E3D Mirrored Aero Titan Upgrade](images/thing_01.jpg)
+![Kodama Trinus E3D Mirrored Aero Titan Upgrade](https://raw.githubusercontent.com/printermuseum/community-designs/c0b4633c1052703c60f9f1ecb80735e2080e2b3e/greg-the-maker/kodama-trinus-e3d-mirrored-aero-titan-upgrade-2179027/images/thing_01.jpg)
 
 ## What the designer wrote
 
