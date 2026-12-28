@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>旧 3D 打印机改 CNC，120 块能改到哪一步？ · zhangbo010</title>
+<meta name="description" content="把全丝杆的 Kodama Trinus 改成桌面雕刻机。42 秒看懂琢美软轴、红米 2 和 3D 打印夹座怎样装在一起。CAD 装配演示，尚未试刻。">
+<meta property="og:image" content="https://zhangbo010.github.io/kodama-trinus-mks-enclosure/poster.jpg">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f7f2;color:#152d35;font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(1180px,100% - 40px, (100svh - 148px) * 16 / 9);margin:0 auto}
+header,footer,.info{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 18px}
+header{padding:16px 0}a{color:#006761;text-underline-offset:.25em}header a{font-weight:650;text-decoration:none}header a:hover{text-decoration:underline}
+figure{margin:0;position:relative}video{display:block;width:100%;aspect-ratio:16/9;background:#edece4;border-radius:9px}
+button{position:absolute;top:12px;right:12px;display:flex;gap:7px;align-items:center;background:#006761;color:white;border:1px solid #ffffff98;padding:10px 16px;border-radius:28px;font-family:inherit;font-weight:600;font-size:15px;line-height:1.4;cursor:pointer;box-shadow:0 3px 10px #152d351f}
+button[hidden]{display:none}button:focus-visible,a:focus-visible{outline:3px solid #c64416;outline-offset:3px}
+.info{padding:12px 0 5px}h1{font-size:clamp(18px,2vw,24px);margin:0;line-height:1.4}
+footer{padding:0 0 10px;font-size:13px;color:#375662}footer a{color:inherit}footer span{display:inline-block}
+@media(max-width:740px){main{width:100%}header,.info,footer{padding-inline:14px}header{font-size:14px}video{border-radius:0}button{padding:8px 12px;top:8px;right:8px}}
+@media(max-height:490px) and (orientation:landscape){main{width:100%}header{display:none}video{max-height:100svh;object-fit:contain;background:#0c1b21;border-radius:0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <a href="https://github.com/zhangbo010/kodama-trinus-mks-enclosure">← 返回 GitHub 项目</a>
+  <a href="https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r7/Trinus-CNC-V2.mp4" download>下载 MP4 ↓</a>
+</header>
+<figure>
+  <video id="film" src="Trinus-CNC-V2.mp4" poster="poster.jpg" controls playsinline preload="auto" width="1920" height="1080" aria-label="旧 3D 打印机改 CNC，42 秒中文项目介绍，含中文字幕" style="height:auto">
+    <a href="Trinus-CNC-V2.mp4">打开 MP4 视频</a>
+  </video>
+  <button id="sound" type="button" hidden>
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4 5 9H2v6h3l6 5Z M15 8a6 6 0 0 1 0 8 M18 5a10 10 0 0 1 0 14"/></svg>
+    <span>从头有声播放</span>
+  </button>
+</figure>
+<div class="info">
+  <h1>旧 3D 打印机改 CNC，120 块能改到哪一步？</h1>
+  <a href="https://github.com/zhangbo010">@zhangbo010</a>
+</div>
+<footer>
+  <span>42 秒 · 中文解说 · CAD 装配演示，尚未试刻</span>
+  <span>原机模型改自 <a href="https://www.thingiverse.com/thing:3129709">Nando65 的 Trinus</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></span>
+</footer>
+</main>
+<script>
+const video = document.getElementById('film');
+const sound = document.getElementById('sound');
+function startManually() {
+  sound.querySelector('span').textContent = '播放视频';
+  sound.hidden = Boolean(video.error);
+}
+async function start() {
+  try {
+    await video.play();
+  } catch (error) {
+    if (error.name !== 'NotAllowedError' || !video.paused) return;
+    video.muted = true;
+    sound.hidden = false;
+    try { await video.play(); } catch { startManually(); }
+  }
+}
+sound.addEventListener('click', () => {
+  video.currentTime = 0;
+  video.muted = false;
+  if (video.volume === 0) video.volume = 1;
+  sound.hidden = true;
+  video.play().catch(startManually);
+});
+video.addEventListener('volumechange', () => {
+  if (!video.muted && video.volume > 0) sound.hidden = true;
+});
+video.addEventListener('error', () => { sound.hidden = true; });
+start();
+</script>
+</body>
+</html>
