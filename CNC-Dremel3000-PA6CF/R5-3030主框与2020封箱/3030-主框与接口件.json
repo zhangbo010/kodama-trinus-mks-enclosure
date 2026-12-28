@@ -1,0 +1,7424 @@
+[
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -145,
+     -255,
+     -295
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "M30_Front section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_Front extrusion",
+   "body_name": "M30_Front",
+   "distance": 290,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146,
+    -255,
+    -295
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Front"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    -266.6,
+    -306.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Front"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    -266.6,
+    -283.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Front"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    -243.4,
+    -306.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Front"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    -243.4,
+    -283.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Front"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_Front"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -145,
+     65,
+     -295
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "M30_Back section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_Back extrusion",
+   "body_name": "M30_Back",
+   "distance": 290,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146,
+    65,
+    -295
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Back"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    53.4,
+    -306.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Back"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    53.4,
+    -283.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Back"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    76.6,
+    -306.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Back"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -146.0,
+    76.6,
+    -283.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_Back"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_Back"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -130,
+     -240,
+     -295
+    ],
+    "x_dir": [
+     0,
+     0,
+     1
+    ],
+    "y_dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "M30_SideL section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_SideL extrusion",
+   "body_name": "M30_SideL",
+   "distance": 290,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -130,
+    -241,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -141.6,
+    -241.0,
+    -306.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -118.4,
+    -241.0,
+    -306.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -141.6,
+    -241.0,
+    -283.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -118.4,
+    -241.0,
+    -283.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideL"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_SideL"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     130,
+     -240,
+     -295
+    ],
+    "x_dir": [
+     0,
+     0,
+     1
+    ],
+    "y_dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "M30_SideR section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_SideR extrusion",
+   "body_name": "M30_SideR",
+   "distance": 290,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    130,
+    -241,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    118.4,
+    -241.0,
+    -306.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    141.6,
+    -241.0,
+    -306.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    118.4,
+    -241.0,
+    -283.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    141.6,
+    -241.0,
+    -283.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 292,
+   "operation": "cut",
+   "targets": [
+    "M30_SideR"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_SideR"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -115,
+     0,
+     -295
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "M30_Zbase section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_Zbase extrusion",
+   "body_name": "M30_Zbase",
+   "distance": 230,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -116,
+    0,
+    -295
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 232,
+   "operation": "cut",
+   "targets": [
+    "M30_Zbase"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -116.0,
+    -11.6,
+    -306.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 232,
+   "operation": "cut",
+   "targets": [
+    "M30_Zbase"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -116.0,
+    -11.6,
+    -283.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 232,
+   "operation": "cut",
+   "targets": [
+    "M30_Zbase"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -116.0,
+    11.6,
+    -306.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 232,
+   "operation": "cut",
+   "targets": [
+    "M30_Zbase"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -116.0,
+    11.6,
+    -283.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 232,
+   "operation": "cut",
+   "targets": [
+    "M30_Zbase"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_Zbase"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     -240,
+     -295
+    ],
+    "x_dir": [
+     0,
+     0,
+     1
+    ],
+    "y_dir": [
+     1,
+     0,
+     0
+    ]
+   },
+   "name": "M30_Yspine section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_Yspine extrusion",
+   "body_name": "M30_Yspine",
+   "distance": 225,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    0,
+    -241,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 227,
+   "operation": "cut",
+   "targets": [
+    "M30_Yspine"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -11.6,
+    -241.0,
+    -306.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 227,
+   "operation": "cut",
+   "targets": [
+    "M30_Yspine"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    11.6,
+    -241.0,
+    -306.6
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 227,
+   "operation": "cut",
+   "targets": [
+    "M30_Yspine"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -11.6,
+    -241.0,
+    -283.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 227,
+   "operation": "cut",
+   "targets": [
+    "M30_Yspine"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    11.6,
+    -241.0,
+    -283.4
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 227,
+   "operation": "cut",
+   "targets": [
+    "M30_Yspine"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_Yspine"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -85,
+     65,
+     -280
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "M30_TowerL section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_TowerL extrusion",
+   "body_name": "M30_TowerL",
+   "distance": 260,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -85,
+    65,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.8,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -96.6,
+    53.4,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -96.6,
+    76.6,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -73.4,
+    53.4,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerL"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -73.4,
+    76.6,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerL"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_TowerL"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     85,
+     65,
+     -280
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "M30_TowerR section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_TowerR extrusion",
+   "body_name": "M30_TowerR",
+   "distance": 260,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    85,
+    65,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.8,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    73.4,
+    53.4,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    73.4,
+    76.6,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    96.6,
+    53.4,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerR"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    96.6,
+    76.6,
+    -281.0
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 262,
+   "operation": "cut",
+   "targets": [
+    "M30_TowerR"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_TowerR"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -70,
+     65,
+     -49
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "M30_Crown section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_Crown extrusion",
+   "body_name": "M30_Crown",
+   "distance": 140,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71,
+    65,
+    -49
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Crown"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    53.4,
+    -60.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Crown"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    53.4,
+    -37.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Crown"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    76.6,
+    -60.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Crown"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    76.6,
+    -37.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Crown"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_Crown"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     -70,
+     65,
+     -159
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "M30_Tie section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -15,
+     13
+    ],
+    [
+     -15,
+     4
+    ],
+    [
+     -13,
+     4
+    ],
+    [
+     -13,
+     8.25
+    ],
+    [
+     -10,
+     8.25
+    ],
+    [
+     -6,
+     4.25
+    ],
+    [
+     -6,
+     -4.25
+    ],
+    [
+     -10,
+     -8.25
+    ],
+    [
+     -13,
+     -8.25
+    ],
+    [
+     -13,
+     -4
+    ],
+    [
+     -15,
+     -4
+    ],
+    [
+     -15,
+     -13
+    ],
+    [
+     -13,
+     -15
+    ],
+    [
+     -4,
+     -15
+    ],
+    [
+     -4,
+     -13
+    ],
+    [
+     -8.25,
+     -13
+    ],
+    [
+     -8.25,
+     -10
+    ],
+    [
+     -4.25,
+     -6
+    ],
+    [
+     4.25,
+     -6
+    ],
+    [
+     8.25,
+     -10
+    ],
+    [
+     8.25,
+     -13
+    ],
+    [
+     4,
+     -13
+    ],
+    [
+     4,
+     -15
+    ],
+    [
+     13,
+     -15
+    ],
+    [
+     15,
+     -13
+    ],
+    [
+     15,
+     -4
+    ],
+    [
+     13,
+     -4
+    ],
+    [
+     13,
+     -8.25
+    ],
+    [
+     10,
+     -8.25
+    ],
+    [
+     6,
+     -4.25
+    ],
+    [
+     6,
+     4.25
+    ],
+    [
+     10,
+     8.25
+    ],
+    [
+     13,
+     8.25
+    ],
+    [
+     13,
+     4
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     13,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     8.25,
+     13
+    ],
+    [
+     8.25,
+     10
+    ],
+    [
+     4.25,
+     6
+    ],
+    [
+     -4.25,
+     6
+    ],
+    [
+     -8.25,
+     10
+    ],
+    [
+     -8.25,
+     13
+    ],
+    [
+     -4,
+     13
+    ],
+    [
+     -4,
+     15
+    ],
+    [
+     -13,
+     15
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "M30_Tie extrusion",
+   "body_name": "M30_Tie",
+   "distance": 140,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71,
+    65,
+    -159
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 6.8,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Tie"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    53.4,
+    -170.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Tie"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    53.4,
+    -147.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Tie"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    76.6,
+    -170.6
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Tie"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Profile bore",
+   "base": [
+    -71.0,
+    76.6,
+    -147.4
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 142,
+   "operation": "cut",
+   "targets": [
+    "M30_Tie"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "M30_Tie"
+   ],
+   "color": "#668190"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -280
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Datum_T10 section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -140,
+     35
+    ],
+    [
+     -145,
+     30
+    ],
+    [
+     -145,
+     -28
+    ],
+    [
+     -140,
+     -33
+    ],
+    [
+     -60,
+     -33
+    ],
+    [
+     -50,
+     -43
+    ],
+    [
+     -50,
+     -260
+    ],
+    [
+     -45,
+     -265
+    ],
+    [
+     45,
+     -265
+    ],
+    [
+     50,
+     -260
+    ],
+    [
+     50,
+     -43
+    ],
+    [
+     60,
+     -33
+    ],
+    [
+     140,
+     -33
+    ],
+    [
+     145,
+     -28
+    ],
+    [
+     145,
+     30
+    ],
+    [
+     140,
+     35
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Datum_T10 extrusion",
+   "body_name": "Datum_T10",
+   "distance": 10,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    -20,
+    -42,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    -20,
+    -42,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    -20,
+    -108,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    -20,
+    -108,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    -20,
+    -152,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    -20,
+    -152,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    -20,
+    -218,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    -20,
+    -218,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    20,
+    -42,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    20,
+    -42,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    20,
+    -108,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    20,
+    -108,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    20,
+    -152,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    20,
+    -152,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Y clearance",
+   "base": [
+    20,
+    -218,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.6,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Underside seat",
+   "base": [
+    20,
+    -218,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 7,
+   "height": 4.5,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    -130,
+    0,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    -130,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -130,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_-130_0"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_-130_0"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    130,
+    0,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    130,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    130,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_130_0"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_130_0"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    -41,
+    0,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    -41,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -41,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_-41_0"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_-41_0"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    41,
+    0,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    41,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    41,
+    0,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_41_0"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_41_0"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    -38,
+    -255,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    -38,
+    -255,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -38,
+    -255,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_-38_-255"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_-38_-255"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    38,
+    -255,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    38,
+    -255,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    38,
+    -255,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_38_-255"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_38_-255"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    0,
+    -215,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    0,
+    -215,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    0,
+    -215,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_0_-215"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_0_-215"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    0,
+    -130,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    0,
+    -130,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    0,
+    -130,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_0_-130"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_0_-130"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    0,
+    -54,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    0,
+    -54,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Datum_T10"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    0,
+    -54,
+    -275.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_T_0_-54"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_T_0_-54"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Datum_T10"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Bridge_L",
+   "corner": [
+    -94,
+    27.5,
+    -217
+   ],
+   "length": 39,
+   "width": 22.5,
+   "height": 200,
+   "operation": "new",
+   "body_name": "Bridge_L"
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "Bridge_L",
+   "distance": 3,
+   "tangent_chain": false,
+   "edges": [
+    [
+     -94,
+     38.75,
+     -217
+    ],
+    [
+     -94,
+     38.75,
+     -17
+    ],
+    [
+     -55,
+     38.75,
+     -217
+    ],
+    [
+     -55,
+     38.75,
+     -17
+    ]
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    -65,
+    26.5,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -65,
+    50,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_L-27"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_L-27"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    -65,
+    26.5,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -65,
+    50,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_L-71"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_L-71"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    -65,
+    26.5,
+    -137
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -65,
+    50,
+    -137
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_L-137"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_L-137"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    -65,
+    26.5,
+    -181
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -65,
+    50,
+    -181
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_L-181"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_L-181"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    -85,
+    26.5,
+    -49
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    -85,
+    26.5,
+    -49
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -85,
+    28.1,
+    -49
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_B_L-49"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_B_L-49"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    -85,
+    26.5,
+    -115
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    -85,
+    26.5,
+    -115
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -85,
+    28.1,
+    -115
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_B_L-115"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_B_L-115"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    -85,
+    26.5,
+    -203
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    -85,
+    26.5,
+    -203
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Bridge_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -85,
+    28.1,
+    -203
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_B_L-203"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_B_L-203"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Bridge_L"
+   ],
+   "color": "#167D87"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     86,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Haunch_L section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -31,
+     -303
+    ],
+    [
+     -31,
+     -282
+    ],
+    [
+     -70,
+     -235
+    ],
+    [
+     -70,
+     -163
+    ],
+    [
+     -74,
+     -159
+    ],
+    [
+     -96,
+     -159
+    ],
+    [
+     -100,
+     -163
+    ],
+    [
+     -100,
+     -234
+    ],
+    [
+     -137,
+     -282
+    ],
+    [
+     -137,
+     -303
+    ],
+    [
+     -133,
+     -307
+    ],
+    [
+     -35,
+     -307
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Haunch_L extrusion",
+   "body_name": "Haunch_L",
+   "distance": 6,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -85,
+    79,
+    -184
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -85,
+    86,
+    -184
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_L85_-184"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_L85_-184"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -85,
+    79,
+    -225
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -85,
+    86,
+    -225
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_L85_-225"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_L85_-225"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -54,
+    79,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -54,
+    86,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_L54_-295"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_L54_-295"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -114,
+    79,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -114,
+    86,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_L114_-295"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_L114_-295"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Haunch_L"
+   ],
+   "color": "#ED7726"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Bridge_R",
+   "corner": [
+    55,
+    27.5,
+    -217
+   ],
+   "length": 39,
+   "width": 22.5,
+   "height": 200,
+   "operation": "new",
+   "body_name": "Bridge_R"
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "Bridge_R",
+   "distance": 3,
+   "tangent_chain": false,
+   "edges": [
+    [
+     55,
+     38.75,
+     -217
+    ],
+    [
+     55,
+     38.75,
+     -17
+    ],
+    [
+     94,
+     38.75,
+     -217
+    ],
+    [
+     94,
+     38.75,
+     -17
+    ]
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    65,
+    26.5,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    65,
+    50,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_R-27"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_R-27"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    65,
+    26.5,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    65,
+    50,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_R-71"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_R-71"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    65,
+    26.5,
+    -137
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    65,
+    50,
+    -137
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_R-137"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_R-137"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus Z clearance",
+   "base": [
+    65,
+    26.5,
+    -181
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    65,
+    50,
+    -181
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7,
+   "height": 3,
+   "operation": "new",
+   "body_name": "Head_Z_R-181"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_Z_R-181"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    85,
+    26.5,
+    -49
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    85,
+    26.5,
+    -49
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    85,
+    28.1,
+    -49
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_B_R-49"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_B_R-49"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    85,
+    26.5,
+    -115
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    85,
+    26.5,
+    -115
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    85,
+    28.1,
+    -115
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_B_R-115"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_B_R-115"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "T nut clearance",
+   "base": [
+    85,
+    26.5,
+    -203
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 24.5,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Counterbore",
+   "base": [
+    85,
+    26.5,
+    -203
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 6.6,
+   "operation": "cut",
+   "targets": [
+    "Bridge_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    85,
+    28.1,
+    -203
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 8.5,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_B_R-203"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_B_R-203"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Bridge_R"
+   ],
+   "color": "#167D87"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     86,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Haunch_R section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     35,
+     -307
+    ],
+    [
+     133,
+     -307
+    ],
+    [
+     137,
+     -303
+    ],
+    [
+     137,
+     -282
+    ],
+    [
+     100,
+     -234
+    ],
+    [
+     100,
+     -163
+    ],
+    [
+     96,
+     -159
+    ],
+    [
+     74,
+     -159
+    ],
+    [
+     70,
+     -163
+    ],
+    [
+     70,
+     -235
+    ],
+    [
+     31,
+     -282
+    ],
+    [
+     31,
+     -303
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Haunch_R extrusion",
+   "body_name": "Haunch_R",
+   "distance": 6,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    85,
+    79,
+    -184
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    85,
+    86,
+    -184
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_R85_-184"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_R85_-184"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    85,
+    79,
+    -225
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    85,
+    86,
+    -225
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_R85_-225"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_R85_-225"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    54,
+    79,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    54,
+    86,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_R54_-295"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_R54_-295"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    114,
+    79,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Haunch_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    114,
+    86,
+    -295
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_H_R114_-295"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_H_R114_-295"
+   ],
+   "color": "#A7BBC6"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Haunch_R"
+   ],
+   "color": "#ED7726"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -280
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Toe_L section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -72,
+     -264
+    ],
+    [
+     -72,
+     -242
+    ],
+    [
+     -119,
+     -195
+    ],
+    [
+     -139,
+     -195
+    ],
+    [
+     -142,
+     -198
+    ],
+    [
+     -142,
+     -264
+    ],
+    [
+     -139,
+     -267
+    ],
+    [
+     -75,
+     -267
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Toe_L extrusion",
+   "body_name": "Toe_L",
+   "distance": 6,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -88,
+    -255,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Toe_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -88,
+    -255,
+    -274
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_F_L88_-255"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_F_L88_-255"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -130,
+    -255,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Toe_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -130,
+    -255,
+    -274
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_F_L130_-255"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_F_L130_-255"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    -130,
+    -212,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Toe_L"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    -130,
+    -212,
+    -274
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_F_L130_-212"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_F_L130_-212"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Toe_L"
+   ],
+   "color": "#ED7726"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -280
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   },
+   "name": "Toe_R section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     75,
+     -267
+    ],
+    [
+     139,
+     -267
+    ],
+    [
+     142,
+     -264
+    ],
+    [
+     142,
+     -198
+    ],
+    [
+     139,
+     -195
+    ],
+    [
+     119,
+     -195
+    ],
+    [
+     72,
+     -242
+    ],
+    [
+     72,
+     -264
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Toe_R extrusion",
+   "body_name": "Toe_R",
+   "distance": 6,
+   "operation": "new"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    88,
+    -255,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Toe_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    88,
+    -255,
+    -274
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_F_R88_-255"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_F_R88_-255"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    130,
+    -255,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Toe_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    130,
+    -255,
+    -274
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_F_R130_-255"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_F_R130_-255"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket clearance",
+   "base": [
+    130,
+    -212,
+    -281
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.5,
+   "height": 8,
+   "operation": "cut",
+   "targets": [
+    "Toe_R"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fastener",
+   "base": [
+    130,
+    -212,
+    -274
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 5,
+   "operation": "new",
+   "body_name": "Head_F_R130_-212"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Head_F_R130_-212"
+   ],
+   "color": "#263745"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Toe_R"
+   ],
+   "color": "#ED7726"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "MastSocket",
+   "corner": [
+    145,
+    30,
+    -310
+   ],
+   "length": 48,
+   "width": 45,
+   "height": 60,
+   "operation": "new",
+   "body_name": "MastSocket"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "MastSocket",
+   "radius": 4,
+   "edges": [
+    [
+     145,
+     30,
+     -280
+    ],
+    [
+     145,
+     75,
+     -280
+    ],
+    [
+     193,
+     30,
+     -280
+    ],
+    [
+     193,
+     75,
+     -280
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Pocket",
+   "corner": [
+    158.7,
+    42.2,
+    -293
+   ],
+   "length": 20.600000000000023,
+   "width": 20.599999999999994,
+   "height": 44,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M5 pilot from base",
+   "base": [
+    152,
+    37,
+    -311
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 19,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M5 pilot from base",
+   "base": [
+    152,
+    68,
+    -311
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 19,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M5 pilot from base",
+   "base": [
+    186,
+    37,
+    -311
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 19,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M5 pilot from base",
+   "base": [
+    186,
+    68,
+    -311
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 19,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M5 side pilot",
+   "base": [
+    178,
+    52.5,
+    -280
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 16,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M5 side pilot",
+   "base": [
+    178,
+    52.5,
+    -262
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.2,
+   "height": 16,
+   "operation": "cut",
+   "targets": [
+    "MastSocket"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "MastSocket"
+   ],
+   "color": "#167D87"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Tooling_105",
+   "corner": [
+    -52.5,
+    -205,
+    -205.5
+   ],
+   "length": 105.0,
+   "width": 150,
+   "height": 12.0,
+   "operation": "new",
+   "body_name": "Tooling_105"
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "Tooling_105",
+   "distance": 4,
+   "tangent_chain": false,
+   "edges": [
+    [
+     -52.5,
+     -205,
+     -199.5
+    ],
+    [
+     -52.5,
+     -55,
+     -199.5
+    ],
+    [
+     52.5,
+     -205,
+     -199.5
+    ],
+    [
+     52.5,
+     -55,
+     -199.5
+    ]
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -36,
+    -190,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -36,
+    -166,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -36,
+    -142,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -36,
+    -118,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -36,
+    -94,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -36,
+    -70,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -12,
+    -190,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -12,
+    -166,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -12,
+    -94,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    -12,
+    -70,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    12,
+    -190,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    12,
+    -166,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    12,
+    -94,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    12,
+    -70,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    36,
+    -190,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    36,
+    -166,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    36,
+    -142,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    36,
+    -118,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    36,
+    -94,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Grid pilot",
+   "base": [
+    36,
+    -70,
+    -206.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.2,
+   "height": 14,
+   "operation": "cut",
+   "targets": [
+    "Tooling_105"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "Tooling_105"
+   ],
+   "color": "#AFC2CC"
+  }
+ },
+ {
+  "command": "inspect.interference",
+  "params": {}
+ }
+]
