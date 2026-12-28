@@ -1,0 +1,1475 @@
+[
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "RetainerPilot",
+   "expression": "2.5 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "LipHeight",
+   "expression": "11.7 mm"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "name": "235 mm double Z cover"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -117.5,
+     -27.5
+    ],
+    [
+     -101,
+     -27.5
+    ],
+    [
+     -83,
+     -43
+    ],
+    [
+     83,
+     -43
+    ],
+    [
+     101,
+     -27.5
+    ],
+    [
+     117.5,
+     -27.5
+    ],
+    [
+     117.5,
+     27.5
+    ],
+    [
+     101,
+     27.5
+    ],
+    [
+     83,
+     35.5
+    ],
+    [
+     -83,
+     35.5
+    ],
+    [
+     -101,
+     27.5
+    ],
+    [
+     -117.5,
+     27.5
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Flat print face",
+   "distance": 4.8,
+   "operation": "new",
+   "body_name": "B_RedmiDeck"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "B_RedmiDeck",
+   "radius": 3,
+   "edges": [
+    [
+     -117.5,
+     -27.5,
+     2
+    ],
+    [
+     117.5,
+     -27.5,
+     2
+    ],
+    [
+     117.5,
+     27.5,
+     2
+    ],
+    [
+     -117.5,
+     27.5,
+     2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "B_RedmiDeck",
+   "radius": 7,
+   "edges": [
+    [
+     -101,
+     -27.5,
+     2
+    ],
+    [
+     -83,
+     -43,
+     2
+    ],
+    [
+     83,
+     -43,
+     2
+    ],
+    [
+     101,
+     -27.5,
+     2
+    ],
+    [
+     101,
+     27.5,
+     2
+    ],
+    [
+     83,
+     35.5,
+     2
+    ],
+    [
+     -83,
+     35.5,
+     2
+    ],
+    [
+     -101,
+     27.5,
+     2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "B_RedmiDeck",
+   "distance": 0.95,
+   "edges": [
+    [
+     0,
+     -43,
+     4.8
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "One piece stiffening web",
+   "corner": [
+    -55,
+    -31.48,
+    -2.2
+   ],
+   "length": 110,
+   "width": 62.96,
+   "height": 2.25,
+   "operation": "join",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Spindle relief",
+   "base": [
+    -90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cap hardware relief",
+   "base": [
+    -103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cap hardware relief",
+   "base": [
+    -77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Spindle relief",
+   "base": [
+    90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cap hardware relief",
+   "base": [
+    77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cap hardware relief",
+   "base": [
+    103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0.0,
+     -13.1,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "name": "Clip profile -112.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -112.82,
+     -0.24
+    ],
+    [
+     -115.15,
+     -0.24
+    ],
+    [
+     -115.15,
+     0.1
+    ],
+    [
+     -114.8,
+     0.55
+    ],
+    [
+     -114.4,
+     1.45
+    ],
+    [
+     -114.12,
+     3.4
+    ],
+    [
+     -114.05,
+     10.15
+    ],
+    [
+     -114.1,
+     12.9
+    ],
+    [
+     -113.85,
+     13.2
+    ],
+    [
+     -112.88,
+     13.2
+    ],
+    [
+     -111.78,
+     11.72
+    ],
+    [
+     -111.78,
+     11.32
+    ],
+    [
+     -112.82,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap -112.5",
+   "operation": "join",
+   "targets": [
+    "B_RedmiDeck"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0.0,
+     -13.1,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "name": "Clip profile -67.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -67.18,
+     -0.24
+    ],
+    [
+     -64.85,
+     -0.24
+    ],
+    [
+     -64.85,
+     0.1
+    ],
+    [
+     -65.2,
+     0.55
+    ],
+    [
+     -65.6,
+     1.45
+    ],
+    [
+     -65.88,
+     3.4
+    ],
+    [
+     -65.95,
+     10.15
+    ],
+    [
+     -65.9,
+     12.9
+    ],
+    [
+     -66.15,
+     13.2
+    ],
+    [
+     -67.12,
+     13.2
+    ],
+    [
+     -68.22,
+     11.72
+    ],
+    [
+     -68.22,
+     11.32
+    ],
+    [
+     -67.18,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap -67.5",
+   "operation": "join",
+   "targets": [
+    "B_RedmiDeck"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0.0,
+     -13.1,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "name": "Clip profile +67.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     67.18,
+     -0.24
+    ],
+    [
+     64.85,
+     -0.24
+    ],
+    [
+     64.85,
+     0.1
+    ],
+    [
+     65.2,
+     0.55
+    ],
+    [
+     65.6,
+     1.45
+    ],
+    [
+     65.88,
+     3.4
+    ],
+    [
+     65.95,
+     10.15
+    ],
+    [
+     65.9,
+     12.9
+    ],
+    [
+     66.15,
+     13.2
+    ],
+    [
+     67.12,
+     13.2
+    ],
+    [
+     68.22,
+     11.72
+    ],
+    [
+     68.22,
+     11.32
+    ],
+    [
+     67.18,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap +67.5",
+   "operation": "join",
+   "targets": [
+    "B_RedmiDeck"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0.0,
+     -13.1,
+     0.0
+    ],
+    "x_dir": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "y_dir": [
+     0.0,
+     0.0,
+     -1.0
+    ]
+   },
+   "name": "Clip profile +112.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     112.82,
+     -0.24
+    ],
+    [
+     115.15,
+     -0.24
+    ],
+    [
+     115.15,
+     0.1
+    ],
+    [
+     114.8,
+     0.55
+    ],
+    [
+     114.4,
+     1.45
+    ],
+    [
+     114.12,
+     3.4
+    ],
+    [
+     114.05,
+     10.15
+    ],
+    [
+     114.1,
+     12.9
+    ],
+    [
+     113.85,
+     13.2
+    ],
+    [
+     112.88,
+     13.2
+    ],
+    [
+     111.78,
+     11.72
+    ],
+    [
+     111.78,
+     11.32
+    ],
+    [
+     112.82,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap +112.5",
+   "operation": "join",
+   "targets": [
+    "B_RedmiDeck"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 retainer pilot",
+   "base": [
+    -74,
+    -35.25,
+    -0.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "RetainerPilot",
+   "height": 5.1,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 retainer pilot",
+   "base": [
+    -74,
+    27.75,
+    -0.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "RetainerPilot",
+   "height": 5.1,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 retainer pilot",
+   "base": [
+    74,
+    -35.25,
+    -0.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "RetainerPilot",
+   "height": 5.1,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 retainer pilot",
+   "base": [
+    74,
+    27.75,
+    -0.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "RetainerPilot",
+   "height": 5.1,
+   "operation": "cut",
+   "targets": [
+    "B_RedmiDeck"
+   ]
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "BayX",
+   "expression": "-24 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "BayY",
+   "expression": "-3.75 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "BayW",
+   "expression": "65 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "BayH",
+   "expression": "56 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "BayR",
+   "expression": "2 mm"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Battery bay tool",
+   "corner": [
+    "BayX - BayW/2",
+    "BayY - BayH/2",
+    -4
+   ],
+   "length": "BayW",
+   "width": "BayH",
+   "height": 11,
+   "operation": "new",
+   "body_name": "BayWindow_Tool"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Round wire opening corners",
+   "body": "BayWindow_Tool",
+   "radius": "BayR",
+   "edges": [
+    [
+     -56.5,
+     -31.75,
+     1.5
+    ],
+    [
+     -56.5,
+     24.25,
+     1.5
+    ],
+    [
+     8.5,
+     -31.75,
+     1.5
+    ],
+    [
+     8.5,
+     24.25,
+     1.5
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.combine",
+  "params": {
+   "name": "K4 access through deck and web",
+   "target": "B_RedmiDeck",
+   "tools": [
+    "BayWindow_Tool"
+   ],
+   "operation": "cut",
+   "keep_tools": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Battery side lead-in",
+   "body": "B_RedmiDeck",
+   "distance": 0.5,
+   "edges": [
+    [
+     0,
+     24.25,
+     4.8
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "B_RedmiDeck"
+   ],
+   "color": "#F27629"
+  }
+ },
+ {
+  "command": "body.print_face",
+  "params": {
+   "body": "B_RedmiDeck",
+   "point": [
+    34,
+    0,
+    4.8
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Wrap over corner of bezel",
+   "corner": [
+    -81,
+    -43.0,
+    4.8
+   ],
+   "length": 27,
+   "width": 14.25,
+   "height": 14.3,
+   "operation": "new",
+   "body_name": "B_LeftFront"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "B_LeftFront",
+   "radius": 3.4,
+   "edges": [
+    [
+     -54,
+     -28.75,
+     13
+    ],
+    [
+     -54,
+     -43.0,
+     13
+    ],
+    [
+     -81,
+     -28.75,
+     13
+    ],
+    [
+     -81,
+     -43.0,
+     13
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "B_LeftFront",
+   "distance": 0.65,
+   "edges": [
+    [
+     -60,
+     -43.0,
+     19.1
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Bare Redmi pocket",
+   "corner": [
+    -67.6,
+    -37.95,
+    4.6
+   ],
+   "length": 17.6,
+   "width": 13.2,
+   "height": "LipHeight + 0.2 mm",
+   "operation": "cut",
+   "targets": [
+    "B_LeftFront"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through",
+   "base": [
+    -74,
+    -35.25,
+    4.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 14.8,
+   "operation": "cut",
+   "targets": [
+    "B_LeftFront"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "B_LeftFront"
+   ],
+   "color": "#2A3E50"
+  }
+ },
+ {
+  "command": "body.print_face",
+  "params": {
+   "body": "B_LeftFront",
+   "point": [
+    -60,
+    -33.75,
+    19.1
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Wrap over corner of bezel",
+   "corner": [
+    -81,
+    21.25,
+    4.8
+   ],
+   "length": 27,
+   "width": 14.25,
+   "height": 14.3,
+   "operation": "new",
+   "body_name": "B_LeftRear"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "B_LeftRear",
+   "radius": 3.4,
+   "edges": [
+    [
+     -54,
+     21.25,
+     13
+    ],
+    [
+     -54,
+     35.5,
+     13
+    ],
+    [
+     -81,
+     21.25,
+     13
+    ],
+    [
+     -81,
+     35.5,
+     13
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "B_LeftRear",
+   "distance": 0.65,
+   "edges": [
+    [
+     -60,
+     35.5,
+     19.1
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Bare Redmi pocket",
+   "corner": [
+    -67.6,
+    17.25,
+    4.6
+   ],
+   "length": 17.6,
+   "width": 13.2,
+   "height": "LipHeight + 0.2 mm",
+   "operation": "cut",
+   "targets": [
+    "B_LeftRear"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through",
+   "base": [
+    -74,
+    27.75,
+    4.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 14.8,
+   "operation": "cut",
+   "targets": [
+    "B_LeftRear"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "B_LeftRear"
+   ],
+   "color": "#2A3E50"
+  }
+ },
+ {
+  "command": "body.print_face",
+  "params": {
+   "body": "B_LeftRear",
+   "point": [
+    -60,
+    26.25,
+    19.1
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Wrap over corner of bezel",
+   "corner": [
+    54,
+    -43.0,
+    4.8
+   ],
+   "length": 27,
+   "width": 14.25,
+   "height": 14.3,
+   "operation": "new",
+   "body_name": "B_RightFront"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "B_RightFront",
+   "radius": 3.4,
+   "edges": [
+    [
+     54,
+     -28.75,
+     13
+    ],
+    [
+     54,
+     -43.0,
+     13
+    ],
+    [
+     81,
+     -28.75,
+     13
+    ],
+    [
+     81,
+     -43.0,
+     13
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "B_RightFront",
+   "distance": 0.65,
+   "edges": [
+    [
+     60,
+     -43.0,
+     19.1
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Bare Redmi pocket",
+   "corner": [
+    50,
+    -37.95,
+    4.6
+   ],
+   "length": 17.6,
+   "width": 13.2,
+   "height": "LipHeight + 0.2 mm",
+   "operation": "cut",
+   "targets": [
+    "B_RightFront"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through",
+   "base": [
+    74,
+    -35.25,
+    4.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 14.8,
+   "operation": "cut",
+   "targets": [
+    "B_RightFront"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "B_RightFront"
+   ],
+   "color": "#2A3E50"
+  }
+ },
+ {
+  "command": "body.print_face",
+  "params": {
+   "body": "B_RightFront",
+   "point": [
+    60,
+    -33.75,
+    19.1
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Wrap over corner of bezel",
+   "corner": [
+    54,
+    21.25,
+    4.8
+   ],
+   "length": 27,
+   "width": 14.25,
+   "height": 14.3,
+   "operation": "new",
+   "body_name": "B_RightRear"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "B_RightRear",
+   "radius": 3.4,
+   "edges": [
+    [
+     54,
+     21.25,
+     13
+    ],
+    [
+     54,
+     35.5,
+     13
+    ],
+    [
+     81,
+     21.25,
+     13
+    ],
+    [
+     81,
+     35.5,
+     13
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "B_RightRear",
+   "distance": 0.65,
+   "edges": [
+    [
+     60,
+     35.5,
+     19.1
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Bare Redmi pocket",
+   "corner": [
+    50,
+    17.25,
+    4.6
+   ],
+   "length": 17.6,
+   "width": 13.2,
+   "height": "LipHeight + 0.2 mm",
+   "operation": "cut",
+   "targets": [
+    "B_RightRear"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 through",
+   "base": [
+    74,
+    27.75,
+    4.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 14.8,
+   "operation": "cut",
+   "targets": [
+    "B_RightRear"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "B_RightRear"
+   ],
+   "color": "#2A3E50"
+  }
+ },
+ {
+  "command": "body.print_face",
+  "params": {
+   "body": "B_RightRear",
+   "point": [
+    60,
+    26.25,
+    19.1
+   ]
+  }
+ },
+ {
+  "command": "view.save",
+  "params": {
+   "name": "01  接线窗底面",
+   "camera": {
+    "target": [
+     0,
+     -3.75,
+     -1
+    ],
+    "yaw": 0,
+    "pitch": -1.47,
+    "distance": 199,
+    "fov": 0.82,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "view.save",
+  "params": {
+   "name": "02  电池仓侧",
+   "camera": {
+    "target": [
+     0,
+     -3.75,
+     3
+    ],
+    "yaw": 0,
+    "pitch": 1.47,
+    "distance": 199,
+    "fov": 0.82,
+    "up": "z"
+   }
+  }
+ },
+ {
+  "command": "body.print_faces",
+  "params": {}
+ },
+ {
+  "command": "inspect.interference",
+  "params": {}
+ }
+]
