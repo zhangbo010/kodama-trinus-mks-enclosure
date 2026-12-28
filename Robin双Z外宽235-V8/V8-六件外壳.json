@@ -1,0 +1,5022 @@
+[
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Original rear footprint",
+   "corner": [
+    -75,
+    27.5,
+    -103
+   ],
+   "length": 150,
+   "width": 27.8,
+   "height": 90.8,
+   "operation": "new",
+   "body_name": "RearChassis"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "RearChassis",
+   "radius": 2,
+   "edges": [
+    [
+     -75,
+     40,
+     -103
+    ],
+    [
+     -75,
+     40,
+     -12.2
+    ],
+    [
+     75,
+     40,
+     -103
+    ],
+    [
+     75,
+     40,
+     -12.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Rear service cavity",
+   "corner": [
+    -72.8,
+    29.7,
+    -100.8
+   ],
+   "length": 145.6,
+   "width": 26.3,
+   "height": 86.4,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Ribbon through front wall",
+   "corner": [
+    45.65,
+    27.1,
+    -72.7
+   ],
+   "length": 10.9,
+   "width": 3.1,
+   "height": 40.8,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Duct attachment",
+   "base": [
+    40,
+    27.0,
+    -22.7
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.8,
+   "height": 3.4,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Duct attachment",
+   "base": [
+    40,
+    27.0,
+    -76.2
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.8,
+   "height": 3.4,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray fastening from below",
+   "base": [
+    -37,
+    31.6,
+    -15.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 4,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray fastening from below",
+   "base": [
+    32,
+    31.6,
+    -15.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 4,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray screwhead relief",
+   "base": [
+    -52.6,
+    30.7,
+    -16.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray screwhead relief",
+   "base": [
+    49.4,
+    30.7,
+    -16.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 5.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus rear frame mounting",
+   "base": [
+    -70.0,
+    27,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus rear frame mounting",
+   "base": [
+    -70.0,
+    27,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus rear frame mounting",
+   "base": [
+    70.0,
+    27,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Trinus rear frame mounting",
+   "base": [
+    70.0,
+    27,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Robin Nano spacer",
+   "base": [
+    -51,
+    29.65,
+    -95
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.2,
+   "height": 5.35,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Board screw pilot",
+   "base": [
+    -51,
+    30.0,
+    -95
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 5.5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Robin Nano spacer",
+   "base": [
+    -51,
+    29.65,
+    -19
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.2,
+   "height": 5.35,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Board screw pilot",
+   "base": [
+    -51,
+    30.0,
+    -19
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 5.5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Robin Nano spacer",
+   "base": [
+    51,
+    29.65,
+    -95
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.2,
+   "height": 5.35,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Board screw pilot",
+   "base": [
+    51,
+    30.0,
+    -95
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 5.5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Robin Nano spacer",
+   "base": [
+    51,
+    29.65,
+    -19
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.2,
+   "height": 5.35,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Board screw pilot",
+   "base": [
+    51,
+    30.0,
+    -19
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 5.5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "USB direct socket",
+   "corner": [
+    -36.25,
+    35.62,
+    -16
+   ],
+   "length": 18.0,
+   "width": 14.68,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "TF direct slot",
+   "corner": [
+    -9.0,
+    35.75,
+    -16
+   ],
+   "length": 18.3,
+   "width": 5.7,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 24 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -98.85
+    ],
+    [
+     31.95,
+     -100.1
+    ],
+    [
+     53.15,
+     -100.1
+    ],
+    [
+     54.4,
+     -98.85
+    ],
+    [
+     53.15,
+     -97.6
+    ],
+    [
+     31.95,
+     -97.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 24",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 28 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -95.16999999999999
+    ],
+    [
+     31.95,
+     -96.41999999999999
+    ],
+    [
+     53.15,
+     -96.41999999999999
+    ],
+    [
+     54.4,
+     -95.16999999999999
+    ],
+    [
+     53.15,
+     -93.91999999999999
+    ],
+    [
+     31.95,
+     -93.91999999999999
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 28",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 32 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -91.49
+    ],
+    [
+     31.95,
+     -92.74
+    ],
+    [
+     53.15,
+     -92.74
+    ],
+    [
+     54.4,
+     -91.49
+    ],
+    [
+     53.15,
+     -90.24
+    ],
+    [
+     31.95,
+     -90.24
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 32",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 36 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -87.80999999999999
+    ],
+    [
+     31.95,
+     -89.05999999999999
+    ],
+    [
+     53.15,
+     -89.05999999999999
+    ],
+    [
+     54.4,
+     -87.80999999999999
+    ],
+    [
+     53.15,
+     -86.55999999999999
+    ],
+    [
+     31.95,
+     -86.55999999999999
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 36",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 40 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -84.13
+    ],
+    [
+     31.95,
+     -85.38
+    ],
+    [
+     53.15,
+     -85.38
+    ],
+    [
+     54.4,
+     -84.13
+    ],
+    [
+     53.15,
+     -82.88
+    ],
+    [
+     31.95,
+     -82.88
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 40",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 44 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -80.44999999999999
+    ],
+    [
+     31.95,
+     -81.69999999999999
+    ],
+    [
+     53.15,
+     -81.69999999999999
+    ],
+    [
+     54.4,
+     -80.44999999999999
+    ],
+    [
+     53.15,
+     -79.19999999999999
+    ],
+    [
+     31.95,
+     -79.19999999999999
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 44",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 48 outline",
+   "plane": {
+    "origin": [
+     -76,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -76.77
+    ],
+    [
+     31.95,
+     -78.02
+    ],
+    [
+     53.15,
+     -78.02
+    ],
+    [
+     54.4,
+     -76.77
+    ],
+    [
+     53.15,
+     -75.52
+    ],
+    [
+     31.95,
+     -75.52
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 48",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 52 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -98.85
+    ],
+    [
+     31.95,
+     -100.1
+    ],
+    [
+     53.15,
+     -100.1
+    ],
+    [
+     54.4,
+     -98.85
+    ],
+    [
+     53.15,
+     -97.6
+    ],
+    [
+     31.95,
+     -97.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 52",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 56 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -95.16999999999999
+    ],
+    [
+     31.95,
+     -96.41999999999999
+    ],
+    [
+     53.15,
+     -96.41999999999999
+    ],
+    [
+     54.4,
+     -95.16999999999999
+    ],
+    [
+     53.15,
+     -93.91999999999999
+    ],
+    [
+     31.95,
+     -93.91999999999999
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 56",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 60 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -91.49
+    ],
+    [
+     31.95,
+     -92.74
+    ],
+    [
+     53.15,
+     -92.74
+    ],
+    [
+     54.4,
+     -91.49
+    ],
+    [
+     53.15,
+     -90.24
+    ],
+    [
+     31.95,
+     -90.24
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 60",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 64 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -87.80999999999999
+    ],
+    [
+     31.95,
+     -89.05999999999999
+    ],
+    [
+     53.15,
+     -89.05999999999999
+    ],
+    [
+     54.4,
+     -87.80999999999999
+    ],
+    [
+     53.15,
+     -86.55999999999999
+    ],
+    [
+     31.95,
+     -86.55999999999999
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 64",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 68 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -84.13
+    ],
+    [
+     31.95,
+     -85.38
+    ],
+    [
+     53.15,
+     -85.38
+    ],
+    [
+     54.4,
+     -84.13
+    ],
+    [
+     53.15,
+     -82.88
+    ],
+    [
+     31.95,
+     -82.88
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 68",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 72 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -80.44999999999999
+    ],
+    [
+     31.95,
+     -81.69999999999999
+    ],
+    [
+     53.15,
+     -81.69999999999999
+    ],
+    [
+     54.4,
+     -80.44999999999999
+    ],
+    [
+     53.15,
+     -79.19999999999999
+    ],
+    [
+     31.95,
+     -79.19999999999999
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 72",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting vent 76 outline",
+   "plane": {
+    "origin": [
+     72.55,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     30.7,
+     -76.77
+    ],
+    [
+     31.95,
+     -78.02
+    ],
+    [
+     53.15,
+     -78.02
+    ],
+    [
+     54.4,
+     -76.77
+    ],
+    [
+     53.15,
+     -75.52
+    ],
+    [
+     31.95,
+     -75.52
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting vent 76",
+   "distance": 3.450000000000003,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Fan pad ramp 80 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -98.75
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -73.1,
+     28.5
+    ],
+    [
+     -70.8,
+     30.8
+    ],
+    [
+     -70.8,
+     32.6
+    ],
+    [
+     -73.1,
+     32.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Fan pad ramp 80",
+   "distance": 2.1,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Fan pad ramp 84 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -78.75
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -73.1,
+     28.5
+    ],
+    [
+     -70.8,
+     30.8
+    ],
+    [
+     -70.8,
+     32.6
+    ],
+    [
+     -73.1,
+     32.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Fan pad ramp 84",
+   "distance": 2.1,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Fan pad ramp 88 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -98.75
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -73.1,
+     48.5
+    ],
+    [
+     -70.8,
+     50.800000000000004
+    ],
+    [
+     -70.8,
+     52.6
+    ],
+    [
+     -73.1,
+     52.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Fan pad ramp 88",
+   "distance": 2.1,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Fan pad ramp 92 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -78.75
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -73.1,
+     48.5
+    ],
+    [
+     -70.8,
+     50.800000000000004
+    ],
+    [
+     -70.8,
+     52.6
+    ],
+    [
+     -73.1,
+     52.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Fan pad ramp 92",
+   "distance": 2.1,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan mount pad",
+   "base": [
+    -74.3,
+    32.6,
+    -97.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 5.1,
+   "height": 3.5,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan screw pilot",
+   "base": [
+    -74.25,
+    32.6,
+    -97.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan mount pad",
+   "base": [
+    -74.3,
+    32.6,
+    -77.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.8,
+   "height": 3.5,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan screw pilot",
+   "base": [
+    -74.25,
+    32.6,
+    -77.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan mount pad",
+   "base": [
+    -74.3,
+    52.6,
+    -97.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.8,
+   "height": 3.5,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan screw pilot",
+   "base": [
+    -74.25,
+    52.6,
+    -97.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan mount pad",
+   "base": [
+    -74.3,
+    52.6,
+    -77.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.8,
+   "height": 3.5,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Fan screw pilot",
+   "base": [
+    -74.25,
+    52.6,
+    -77.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2,
+   "height": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Lower harness exit",
+   "corner": [
+    -34,
+    39.0,
+    -104
+   ],
+   "length": 27,
+   "width": 11.5,
+   "height": 3.8,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Lower harness exit",
+   "corner": [
+    6,
+    39.0,
+    -104
+   ],
+   "length": 27,
+   "width": 11.5,
+   "height": 3.8,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Lower cover boss clear of fan",
+   "corner": [
+    -58.2,
+    48.1,
+    -102
+   ],
+   "length": 6.4,
+   "width": 7.2,
+   "height": 5.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Lower left rear cover pilot",
+   "base": [
+    -55,
+    49.1,
+    -99.85
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 6.45,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Rear cover boss",
+   "corner": [
+    -73,
+    48.1,
+    -20.45
+   ],
+   "length": 8.3,
+   "width": 7.2,
+   "height": 6.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Rear cover pilot",
+   "base": [
+    -68.0,
+    49.1,
+    -17.3
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 6.45,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Rear cover boss",
+   "corner": [
+    64.7,
+    48.1,
+    -103.0
+   ],
+   "length": 8.3,
+   "width": 7.2,
+   "height": 6.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Rear cover pilot",
+   "base": [
+    68.0,
+    49.1,
+    -99.85
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 6.45,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Rear cover boss",
+   "corner": [
+    64.7,
+    48.1,
+    -20.45
+   ],
+   "length": 8.3,
+   "width": 7.2,
+   "height": 6.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Rear cover pilot",
+   "base": [
+    68.0,
+    49.1,
+    -17.3
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.5,
+   "height": 6.45,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear fastening ramp 114 outline",
+   "plane": {
+    "origin": [
+     -73,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     41.6,
+     -14.2
+    ],
+    [
+     48.13,
+     -20.45
+    ],
+    [
+     48.13,
+     -14.2
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear fastening ramp 114",
+   "distance": 8.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear fastening ramp 118 outline",
+   "plane": {
+    "origin": [
+     64.7,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     41.6,
+     -14.2
+    ],
+    [
+     48.13,
+     -20.45
+    ],
+    [
+     48.13,
+     -14.2
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear fastening ramp 118",
+   "distance": 8.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear fastening ramp 122 outline",
+   "plane": {
+    "origin": [
+     64.7,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     41.6,
+     -101
+    ],
+    [
+     48.13,
+     -96.69999999999999
+    ],
+    [
+     48.13,
+     -101
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear fastening ramp 122",
+   "distance": 8.3,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Rear fastening ramp 126 outline",
+   "plane": {
+    "origin": [
+     -58.2,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     41.6,
+     -101
+    ],
+    [
+     48.13,
+     -96.69999999999999
+    ],
+    [
+     48.13,
+     -101
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Rear fastening ramp 126",
+   "distance": 6.4,
+   "operation": "join",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Port edge separation",
+   "corner": [
+    -36.25,
+    50.2,
+    -14.45
+   ],
+   "length": 18.0,
+   "width": 5.4,
+   "height": 2.55,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Port edge separation",
+   "corner": [
+    -9,
+    41.35,
+    -14.45
+   ],
+   "length": 18.3,
+   "width": 14.25,
+   "height": 2.55,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Harness edge separation",
+   "corner": [
+    -34,
+    50.4,
+    -103.2
+   ],
+   "length": 27,
+   "width": 5.2,
+   "height": 2.5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Harness edge separation",
+   "corner": [
+    6,
+    50.4,
+    -103.2
+   ],
+   "length": 27,
+   "width": 5.2,
+   "height": 2.5,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cone",
+  "params": {
+   "name": "First-layer relief on frame datum",
+   "base": [
+    -70.0,
+    27.48,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "radius": 2.12,
+   "top_radius": 1.78,
+   "height": 0.34,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cone",
+  "params": {
+   "name": "First-layer relief on frame datum",
+   "base": [
+    -70.0,
+    27.48,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "radius": 2.12,
+   "top_radius": 1.78,
+   "height": 0.34,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cone",
+  "params": {
+   "name": "First-layer relief on frame datum",
+   "base": [
+    70.0,
+    27.48,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "radius": 2.12,
+   "top_radius": 1.78,
+   "height": 0.34,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cone",
+  "params": {
+   "name": "First-layer relief on frame datum",
+   "base": [
+    70.0,
+    27.48,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "radius": 2.12,
+   "top_radius": 1.78,
+   "height": 0.34,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 138 outline",
+   "plane": {
+    "origin": [
+     -74.25,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     33.29,
+     -98.4
+    ],
+    [
+     34.014,
+     -97.7
+    ],
+    [
+     33.29,
+     -97.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 138",
+   "distance": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 142 outline",
+   "plane": {
+    "origin": [
+     -74.25,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     33.29,
+     -78.4
+    ],
+    [
+     34.014,
+     -77.7
+    ],
+    [
+     33.29,
+     -77.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 142",
+   "distance": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 146 outline",
+   "plane": {
+    "origin": [
+     -74.25,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     53.29,
+     -98.4
+    ],
+    [
+     54.014,
+     -97.7
+    ],
+    [
+     53.29,
+     -97.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 146",
+   "distance": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 150 outline",
+   "plane": {
+    "origin": [
+     -74.25,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     53.29,
+     -78.4
+    ],
+    [
+     54.014,
+     -77.7
+    ],
+    [
+     53.29,
+     -77.0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Peaked roof on horizontal fan pilot 150",
+   "distance": 3.6,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 head and tool relief",
+   "base": [
+    -70,
+    29.7,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.4,
+   "height": 26,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 head and tool relief",
+   "base": [
+    -70,
+    29.7,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.4,
+   "height": 26,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 head and tool relief",
+   "base": [
+    70,
+    29.7,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.4,
+   "height": 26,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M3 head and tool relief",
+   "base": [
+    70,
+    29.7,
+    -71
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 6.4,
+   "height": 26,
+   "operation": "cut",
+   "targets": [
+    "RearChassis"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "RearChassis"
+   ],
+   "color": "#50646A"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Flat-bed screen tray",
+   "corner": [
+    -57.32,
+    -31.48,
+    -12.2
+   ],
+   "length": 114.64,
+   "width": 66.98,
+   "height": 10.0,
+   "operation": "new",
+   "body_name": "DisplayTray"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Board pocket",
+   "corner": [
+    -56.82,
+    -30.66,
+    -9.5
+   ],
+   "length": 113.32,
+   "width": 65.58,
+   "height": 9.5,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Vertical cable slot",
+   "corner": [
+    51.1,
+    -15.35,
+    -12.8
+   ],
+   "length": 5.4,
+   "width": 35.85,
+   "height": 3.7,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    -52.6,
+    -26.3,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting screw",
+   "base": [
+    -52.6,
+    -26.3,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.8,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    -52.6,
+    30.7,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting screw",
+   "base": [
+    -52.6,
+    30.7,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.8,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    49.4,
+    -26.3,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting screw",
+   "base": [
+    49.4,
+    -26.3,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.8,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting post",
+   "base": [
+    49.4,
+    30.7,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.4,
+   "height": 4.95,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen mounting screw",
+   "base": [
+    49.4,
+    30.7,
+    -12.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.8,
+   "height": 9,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment boss",
+   "base": [
+    -37,
+    31.6,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8,
+   "height": 4.45,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment pilot",
+   "base": [
+    -37,
+    31.6,
+    -12.42
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 6.4,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment boss",
+   "base": [
+    32,
+    31.6,
+    -9.55
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 8,
+   "height": 4.45,
+   "operation": "join",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Tray attachment pilot",
+   "base": [
+    32,
+    31.6,
+    -12.42
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 6.4,
+   "operation": "cut",
+   "targets": [
+    "DisplayTray"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "DisplayTray"
+   ],
+   "color": "#51676D"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Open-sided ribbon channel",
+   "corner": [
+    44,
+    -16.8,
+    -79.5
+   ],
+   "length": 13.32,
+   "width": 44.3,
+   "height": 67.3,
+   "operation": "new",
+   "body_name": "CableDuct"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Lay-in cable cavity",
+   "corner": [
+    43,
+    -15.35,
+    -72.6
+   ],
+   "length": 13.5,
+   "width": 40.75,
+   "height": 61.1,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Ribbon passes into motherboard case",
+   "corner": [
+    43.0,
+    25.1,
+    -72.6
+   ],
+   "length": 13.5,
+   "width": 2.9,
+   "height": 40.6,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Integral attachment ear",
+   "corner": [
+    37,
+    22,
+    -25.75
+   ],
+   "length": 14.5,
+   "width": 5.5,
+   "height": 6.1,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting screw ear 175 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -25.75
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     51.4,
+     22
+    ],
+    [
+     51.4,
+     25.6
+    ],
+    [
+     55.16,
+     25.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting screw ear 175",
+   "distance": 6.1,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Attachment pilot",
+   "base": [
+    40,
+    21.8,
+    -22.7
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.05,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Integral attachment ear",
+   "corner": [
+    37,
+    22,
+    -79.25
+   ],
+   "length": 14.5,
+   "width": 5.5,
+   "height": 6.1,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Self-supporting screw ear 181 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -79.25
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     51.4,
+     22
+    ],
+    [
+     51.4,
+     25.6
+    ],
+    [
+     55.16,
+     25.6
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Self-supporting screw ear 181",
+   "distance": 6.1,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Attachment pilot",
+   "base": [
+    40,
+    21.8,
+    -76.2
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 2.05,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Side cover fastening",
+   "base": [
+    43.8,
+    -14.6,
+    -75.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 1.65,
+   "height": 3.8,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Lid corner screw land",
+   "corner": [
+    44,
+    -16.8,
+    -17.95
+   ],
+   "length": 4.0,
+   "width": 4.5,
+   "height": 4.3,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Lid land ramp 188 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -17.95
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     47.92,
+     -15.39
+    ],
+    [
+     47.92,
+     -12.3
+    ],
+    [
+     51.8,
+     -15.39
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Lid land ramp 188",
+   "distance": 4.3,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Side cover fastening",
+   "base": [
+    43.8,
+    -14.6,
+    -15.8
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 1.65,
+   "height": 3.8,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Side cover fastening",
+   "base": [
+    43.8,
+    19.8,
+    -75.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 1.65,
+   "height": 3.8,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Lid corner screw land",
+   "corner": [
+    44,
+    23.0,
+    -17.95
+   ],
+   "length": 4.0,
+   "width": 4.5,
+   "height": 4.3,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "Lid land ramp 195 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -17.95
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     47.92,
+     25.44
+    ],
+    [
+     47.92,
+     23.0
+    ],
+    [
+     51.8,
+     25.44
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Lid land ramp 195",
+   "distance": 4.3,
+   "operation": "join",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Side cover fastening",
+   "base": [
+    43.8,
+    25.4,
+    -15.8
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 1.65,
+   "height": 3.8,
+   "operation": "cut",
+   "targets": [
+    "CableDuct"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "CableDuct"
+   ],
+   "color": "#50646A"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Flat ribbon service cheek",
+   "corner": [
+    42.6,
+    -16.8,
+    -79.5
+   ],
+   "length": 1.4,
+   "width": 44.3,
+   "height": 67.3,
+   "operation": "new",
+   "body_name": "RibbonServiceCheek"
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M2 clearance",
+   "base": [
+    42.3,
+    -14.6,
+    -75.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2.25,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "RibbonServiceCheek"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M2 clearance",
+   "base": [
+    42.3,
+    -14.6,
+    -15.8
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2.25,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "RibbonServiceCheek"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M2 clearance",
+   "base": [
+    42.3,
+    19.8,
+    -75.7
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2.25,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "RibbonServiceCheek"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "M2 clearance",
+   "base": [
+    42.3,
+    25.4,
+    -15.8
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 2.25,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "RibbonServiceCheek"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Ear notch",
+   "corner": [
+    42.2,
+    21.75,
+    -25.95
+   ],
+   "length": 2.1,
+   "width": 6.05,
+   "height": 6.5,
+   "operation": "cut",
+   "targets": [
+    "RibbonServiceCheek"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Ear notch",
+   "corner": [
+    42.2,
+    21.75,
+    -79.45
+   ],
+   "length": 2.1,
+   "width": 6.05,
+   "height": 6.5,
+   "operation": "cut",
+   "targets": [
+    "RibbonServiceCheek"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "RibbonServiceCheek"
+   ],
+   "color": "#46585D"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Compact rear service panel",
+   "corner": [
+    -75,
+    55.3,
+    -103
+   ],
+   "length": 150,
+   "width": 2.2,
+   "height": 90.8,
+   "operation": "new",
+   "body_name": "RearCover"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "RearCover",
+   "radius": 2,
+   "edges": [
+    [
+     -75,
+     56,
+     -103
+    ],
+    [
+     -75,
+     56,
+     -12.2
+    ],
+    [
+     75,
+     56,
+     -103
+    ],
+    [
+     75,
+     56,
+     -12.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cover screw",
+   "base": [
+    -55,
+    55,
+    -99.85
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.1,
+   "height": 3.2,
+   "operation": "cut",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cover screw",
+   "base": [
+    -68,
+    55,
+    -17.3
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.1,
+   "height": 3.2,
+   "operation": "cut",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cover screw",
+   "base": [
+    68,
+    55,
+    -99.85
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.1,
+   "height": 3.2,
+   "operation": "cut",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Cover screw",
+   "base": [
+    68,
+    55,
+    -17.3
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.1,
+   "height": 3.2,
+   "operation": "cut",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "RearCover",
+   "name": "Service panel outer edge bevel",
+   "edges": [
+    [
+     0,
+     57.5,
+     -103
+    ]
+   ],
+   "distance": 0.85,
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Integral upper port edge",
+   "corner": [
+    -36.03,
+    50.3,
+    -14.4
+   ],
+   "length": 17.56,
+   "width": 5.12,
+   "height": 2.2,
+   "operation": "join",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Integral upper port edge",
+   "corner": [
+    -8.78,
+    41.45,
+    -14.4
+   ],
+   "length": 17.86,
+   "width": 13.97,
+   "height": 2.2,
+   "operation": "join",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Integral lower harness edge",
+   "corner": [
+    -33.78,
+    50.5,
+    -103.0
+   ],
+   "length": 26.56,
+   "width": 4.92,
+   "height": 2.2,
+   "operation": "join",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Integral lower harness edge",
+   "corner": [
+    6.22,
+    50.5,
+    -103.0
+   ],
+   "length": 26.56,
+   "width": 4.92,
+   "height": 2.2,
+   "operation": "join",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "name": "TF finger access facets 220 outline",
+   "plane": {
+    "origin": [
+     0,
+     0,
+     -14.6
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -7.8,
+     41.1
+    ],
+    [
+     7.8,
+     41.1
+    ],
+    [
+     3.2,
+     45.7
+    ],
+    [
+     -3.2,
+     45.7
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "TF finger access facets 220",
+   "distance": 2.8,
+   "operation": "cut",
+   "targets": [
+    "RearCover"
+   ]
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "RearCover"
+   ],
+   "color": "#495A61"
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": "XY",
+   "name": "One-piece cover perimeter"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -117.5,
+     -27.5
+    ],
+    [
+     -70,
+     -27.5
+    ],
+    [
+     -58,
+     -31.48
+    ],
+    [
+     58,
+     -31.48
+    ],
+    [
+     70,
+     -27.5
+    ],
+    [
+     117.5,
+     -27.5
+    ],
+    [
+     117.5,
+     27.5
+    ],
+    [
+     71,
+     27.5
+    ],
+    [
+     58,
+     35.5
+    ],
+    [
+     -58,
+     35.5
+    ],
+    [
+     -71,
+     27.5
+    ],
+    [
+     -117.5,
+     27.5
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Continuous top skin",
+   "distance": 2.4,
+   "operation": "new",
+   "body_name": "FullWidthTop"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "FullWidthTop",
+   "radius": 1.5,
+   "edges": [
+    [
+     -117.5,
+     -27.5,
+     1.2
+    ],
+    [
+     117.5,
+     -27.5,
+     1.2
+    ],
+    [
+     117.5,
+     27.5,
+     1.2
+    ],
+    [
+     -117.5,
+     27.5,
+     1.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "body": "FullWidthTop",
+   "radius": 4,
+   "edges": [
+    [
+     -70,
+     -27.5,
+     1.2
+    ],
+    [
+     -58,
+     -31.48,
+     1.2
+    ],
+    [
+     58,
+     -31.48,
+     1.2
+    ],
+    [
+     70,
+     -27.5,
+     1.2
+    ],
+    [
+     71,
+     27.5,
+     1.2
+    ],
+    [
+     58,
+     35.5,
+     1.2
+    ],
+    [
+     -58,
+     35.5,
+     1.2
+    ],
+    [
+     -71,
+     27.5,
+     1.2
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "body": "FullWidthTop",
+   "name": "Continuous touch-panel edge bevel",
+   "edges": [
+    [
+     0,
+     -31.48,
+     2.4
+    ]
+   ],
+   "distance": 1.05,
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Screen carrier locating rim",
+   "corner": [
+    -57.32,
+    -31.48,
+    -2.2
+   ],
+   "length": 114.64,
+   "width": 66.98,
+   "height": 2.25,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Flush glass aperture",
+   "corner": [
+    -44.75,
+    -26.4,
+    -3
+   ],
+   "length": 86.7,
+   "width": 57.2,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance above spindle end",
+   "base": [
+    -90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    -103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    -77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Clearance above spindle end",
+   "base": [
+    90.0,
+    -10,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 19,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    77.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Front cap hardware relief",
+   "base": [
+    103.0,
+    -20,
+    -0.15
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 10,
+   "height": 1.05,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    -52.6,
+    -26.3,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    -52.6,
+    -26.3,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    -52.6,
+    30.7,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    -52.6,
+    30.7,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    49.4,
+    -26.3,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    49.4,
+    -26.3,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Screen-height boss",
+   "base": [
+    49.4,
+    30.7,
+    -3.1
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.1,
+   "height": 1.05,
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Blind M2.5 from below",
+   "base": [
+    49.4,
+    30.7,
+    -3.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.0,
+   "height": 4.25,
+   "operation": "cut",
+   "targets": [
+    "FullWidthTop"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     -13.1,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "name": "Clip profile -112.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -112.82,
+     -0.24
+    ],
+    [
+     -115.15,
+     -0.24
+    ],
+    [
+     -115.15,
+     0.1
+    ],
+    [
+     -114.8,
+     0.55
+    ],
+    [
+     -114.4,
+     1.45
+    ],
+    [
+     -114.12,
+     3.4
+    ],
+    [
+     -114.05,
+     10.15
+    ],
+    [
+     -114.1,
+     12.9
+    ],
+    [
+     -113.85,
+     13.2
+    ],
+    [
+     -112.88,
+     13.2
+    ],
+    [
+     -111.78,
+     11.72
+    ],
+    [
+     -111.78,
+     11.32
+    ],
+    [
+     -112.82,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap -112.5",
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     -13.1,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "name": "Clip profile -67.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     -67.18,
+     -0.24
+    ],
+    [
+     -64.85,
+     -0.24
+    ],
+    [
+     -64.85,
+     0.1
+    ],
+    [
+     -65.2,
+     0.55
+    ],
+    [
+     -65.6,
+     1.45
+    ],
+    [
+     -65.88,
+     3.4
+    ],
+    [
+     -65.95,
+     10.15
+    ],
+    [
+     -65.9,
+     12.9
+    ],
+    [
+     -66.15,
+     13.2
+    ],
+    [
+     -67.12,
+     13.2
+    ],
+    [
+     -68.22,
+     11.72
+    ],
+    [
+     -68.22,
+     11.32
+    ],
+    [
+     -67.18,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap -67.5",
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     -13.1,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "name": "Clip profile +67.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     67.18,
+     -0.24
+    ],
+    [
+     64.85,
+     -0.24
+    ],
+    [
+     64.85,
+     0.1
+    ],
+    [
+     65.2,
+     0.55
+    ],
+    [
+     65.6,
+     1.45
+    ],
+    [
+     65.88,
+     3.4
+    ],
+    [
+     65.95,
+     10.15
+    ],
+    [
+     65.9,
+     12.9
+    ],
+    [
+     66.15,
+     13.2
+    ],
+    [
+     67.12,
+     13.2
+    ],
+    [
+     68.22,
+     11.72
+    ],
+    [
+     68.22,
+     11.32
+    ],
+    [
+     67.18,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap +67.5",
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     -13.1,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     -1
+    ]
+   },
+   "name": "Clip profile +112.5"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     112.82,
+     -0.24
+    ],
+    [
+     115.15,
+     -0.24
+    ],
+    [
+     115.15,
+     0.1
+    ],
+    [
+     114.8,
+     0.55
+    ],
+    [
+     114.4,
+     1.45
+    ],
+    [
+     114.12,
+     3.4
+    ],
+    [
+     114.05,
+     10.15
+    ],
+    [
+     114.1,
+     12.9
+    ],
+    [
+     113.85,
+     13.2
+    ],
+    [
+     112.88,
+     13.2
+    ],
+    [
+     111.78,
+     11.72
+    ],
+    [
+     111.78,
+     11.32
+    ],
+    [
+     112.82,
+     10.28
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Integral cap snap +112.5",
+   "operation": "join",
+   "targets": [
+    "FullWidthTop"
+   ],
+   "distance": 9.4
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "FullWidthTop"
+   ],
+   "color": "#46585D"
+  }
+ }
+]
