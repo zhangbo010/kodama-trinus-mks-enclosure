@@ -2,7 +2,17 @@
 
 拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。琢美 3000 主机通过右 Z 柱侧挂支架承托。
 
-## R3 · 红米 2 上位机与 TFT35 双版同图
+## R4 · 小政 K4 内置红米 2，2020 槽嵌亚克力封箱
+
+[双版封箱装配 SC](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/R4-双版与亚克力封箱.sc?raw=true) · [长杆高罩 SC](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/R4-双版与长杆高罩.sc?raw=true) · [五页 A3 图纸](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/Trinus-R4-封箱与双版装配.pdf) · [STEP、DXF、型材切长与三盘打印说明](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/README.md)
+
+![红米 2 版与 2020 型材槽嵌封箱](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/亚克力封箱.png)
+
+两台均移除前置小屏。A 版保留 TFT35 和后盒，B 版将小政 K4 及接线收在红米 2 电池仓，取消后置驱动板和外接 USB 回路。板卡为占位模型。仅供断电、无刀试装，戴森接口只预留普通停机清洁用途。
+
+[先切 40 × 50 试片](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/封箱/DXF/00-试配40x50.dxf?raw=true)核对 6 mm 槽口与 5 mm 板厚。[查看嵌槽剖面](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/封箱/槽口剖面与型材下料.png)
+
+## R3 · 历史方案，红米 2 通过 OTG 连接后盒
 
 [两台并排的 SolidCraft 装配](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-双版同图.sc?raw=true) · [双版完整软轴走线](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-双版长杆走线.sc?raw=true) · [A3 装配图](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf) · [红米 2 顶盖 STEP、摆盘与安装说明](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md)
 
