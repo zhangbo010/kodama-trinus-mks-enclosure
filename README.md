@@ -1,3 +1,7 @@
+[![播放 42 秒中文视频：旧 3D 打印机改 CNC，120 块能改到哪一步？](docs/thumbs/trinus-cnc-v2.jpg)](https://zhangbo010.github.io/kodama-trinus-mks-enclosure/)
+
+[▶ 在线播放](https://zhangbo010.github.io/kodama-trinus-mks-enclosure/) · [下载 MP4](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r7/Trinus-CNC-V2.mp4)　42 秒 · 中文解说与字幕 · CAD 装配演示
+
 # 我把一台全丝杆 3D 打印机重新设计成了桌面 CNC
 
 我是 [@zhangbo010](https://github.com/zhangbo010)。这次，我给 **Kodama Trinus** 设计了一套雕刻机改装件。喷头换成了琢美的软轴雕刻头，机顶那块控制屏，则是一部旧的 **红米 2**。
