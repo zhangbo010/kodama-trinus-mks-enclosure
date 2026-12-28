@@ -1,78 +1,79 @@
-[![播放 42 秒中文视频：旧 3D 打印机改 CNC，120 块能改到哪一步？](docs/thumbs/trinus-cnc-v2.jpg)](https://zhangbo010.github.io/kodama-trinus-mks-enclosure/)
+**English** · [简体中文](README.zh-CN.md)
 
-[▶ 在线播放](https://zhangbo010.github.io/kodama-trinus-mks-enclosure/) · [下载 MP4](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r7/Trinus-CNC-V2.mp4)　42 秒 · 中文解说与字幕 · CAD 装配演示
+[![Watch the 42-second Trinus conversion video in Mandarin](docs/thumbs/trinus-cnc-v2.jpg)](https://zhangbo010.github.io/kodama-trinus-mks-enclosure/)
 
-# 我把一台全丝杆 3D 打印机重新设计成了桌面 CNC
+[▶ Watch the video](https://zhangbo010.github.io/kodama-trinus-mks-enclosure/) · [Download MP4](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r7/Trinus-CNC-V2.mp4) · 42 seconds, Mandarin narration and captions · R7 CAD animation
 
-我是 [@zhangbo010](https://github.com/zhangbo010)。这次，我给 **Kodama Trinus** 设计了一套雕刻机改装件。喷头换成了琢美的软轴雕刻头，机顶那块控制屏，则是一部旧的 **红米 2**。
+# A second life for my Trinus 3D printer
 
-我想用它刻字、刻标志、刻线稿。举个例子，**让这台机器给自己刻一块铭牌**。按我的设想，在手机上选好图案，刻刀就沿着字的轮廓走，旁边不用再摆一台电脑。
+I’m [@zhangbo010](https://github.com/zhangbo010). My old Kodama Trinus already has a worktable and three lead-screw axes. I designed a desktop CNC engraver around those parts, a Dremel 3000 and a spare Redmi 2. The first thing I’d like it to engrave is its own nameplate.
 
-[![同一台 Trinus 桌面 CNC 的两种状态。左边是装上红米 2 和琢美软轴的裸机，右边是放入透明收纳箱的样子](docs/thumbs/r7-studio.jpg)](docs/renders/r7-studio.png)
+The **¥120** in the video is a rough allowance for printed mounting parts and fasteners. It assumes I can reuse the printer, rotary tool, flex shaft and phone. It leaves out the controller, enclosure and tooling.
 
-*左图展示整机和软轴走线，右图展示矮箱收纳，省略了软轴中段。点击图片看高清渲染。*
+[![Two Trinus conversions with complete flex shafts. Robin TFT35 on the left and Redmi 2 on the right.](docs/renders/r81-assembly.png)](docs/renders/r81-assembly.png)
 
-**目前进度**　我已完成结构设计、数字装配和切片检查。手机界面是设计示意，实机联调和试刻还没做。
+**R8.1** · Both machines use the measured **235 mm** outside span. The blue top holds the Robin TFT35. The orange one holds the Redmi 2. Follow each shaft from the motor behind the right column to the handpiece on the carriage.
 
-**[看全部 63 张图](docs/gallery.md) · [翻 18 页图纸](docs/drawings.md) · [下载 CNC 改装件和整机模型](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r7/Trinus-CNC-R7.zip) · [看完整开发记录](docs/development.md)**
+**[Get the CAD and drawings](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r8.1/Trinus-235mm-R8.1-V8.zip)** · [Both machines in SolidCraft](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/raw/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-双版完整软轴总装.sc?raw=true) · [Redmi 2](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/raw/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Redmi2.sc?raw=true) · [Robin](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/raw/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Robin.sc?raw=true) · [Fit checks](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235)
 
-## 为什么只让雕刻头跟着滑块走？
+> **CAD and unpowered fit checks only.** Remove the cutter and disconnect power. The [Dremel 225 manual](https://www.dremel.com/storage/en-us/225-02-211625-original%24pdf-120156-en-us.pdf) calls for holding the handpiece at startup and avoiding multiple bends. The fixed handpiece and return loop shown here still need redesign before powered testing. Cutting performance, including on stainless steel, has yet to be tested.
 
-这台打印机最值得留下的是三轴丝杆。我保留了原机架、底板和工作台，拆掉整个挤出头和挂板，给原来的滑块设计了一个夹座。上下两片压盖一起抱住琢美 225 手柄。
+## What moves with the carriage?
 
-琢美 3000 主机比手柄重得多。我在右边立柱背后设计了一个可以 3D 打印的托座，主机从上方放进去，接头朝上。软轴从顶部绕回来，把动力传到前面的手柄。这样，滑块就不用背着整台电磨来回跑了。
+I removed the entire extruder and its mounting plate in CAD. Two narrow caps hold the 225 handpiece against a printed seat on the original slider. The heavier motor stays on the frame. Its coupling points up, so you can see the whole flexible drive above the machine.
 
-| 正面 · 原来装喷头的位置 | 背面 · 右立柱上的琢美主机 |
+| Redmi 2 · The complete shaft | Robin · Behind the right Z column |
 | :---: | :---: |
-| [![夹座用两片压盖固定软轴手柄](docs/thumbs/r2-7.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R2-Z侧挂/软轴手柄.png) | [![主机嵌入青色打印座，接头朝上](docs/thumbs/r6-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/后视总装.png) |
+| [![Upright Dremel and complete return loop](docs/renders/r81-redmi.png)](docs/renders/r81-redmi.png) | [![Offset holder next to the rear board enclosure and upward-facing ports](docs/renders/r81-robin.png)](docs/renders/r81-robin.png) |
 
-## 红米 2 的背面比正面更有意思
+The Redmi motor sits on the column centerline. The Robin board box needs some of the same space, so I moved its motor 40 mm outboard and tucked the lower part of the bracket under the box. Both machines keep the original base and table.
 
-我把红米 2 横放在两根立柱之间，正面当触摸屏，背面的电池仓留给小政 K4 控制板。这样就能省掉机身前面的小屏和背后的主板盒。
-
-把模型翻过来一看，手机装得下，接线口却被托板挡住了。最后一版，我对着电池仓给托板开了一个 **65 × 56 mm** 的窗口，线可以从两根立柱之间穿下来。
-
-| 从上面看 · 红米 2 和模拟界面 | 从下面看 · 留给 K4 的接线窗 |
+| Two caps grip the handpiece | The original R6 drop-in motor seat |
 | :---: | :---: |
-| [![橙色顶座的四个压角固定横放的红米 2](docs/thumbs/r7-phone.jpg)](docs/renders/r7-phone.png) | [![从两根立柱之间看到电池仓和接头的预留空间](docs/thumbs/r7-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/两柱间接线.png) |
+| [![Two caps grip the handpiece](docs/thumbs/r2-7.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R2-Z侧挂/软轴手柄.png) | [![The original R6 drop-in motor seat](docs/thumbs/r6-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/后视总装.png) |
 
-## 给它做一个看得见里面的箱子
+## A phone with room for a controller
 
-我想把声音尽量留在箱子里，也想随时看清刀头。于是我用手头的 2020 铝型材设计了一套独立外框，把 5 mm 透明亚克力嵌进型材槽。前门可以整块取下，右侧橙色盖子下面留了清洁口。矮箱用来收纳，另画了一个[高罩](docs/renders/r7-high.png)看软轴需要多少空间。实际降噪效果还要测。
+The idea is to choose a job on the phone and let a K4 board inside the battery bay control the axes. My first mount covered the connectors. A 65 × 56 mm opening now lets the wiring pass down between the two columns. The Redmi version needs no separate front display or rear controller box.
 
-| 亚克力怎样卡进型材 | 橙色盖子下面的清洁口 |
+| Redmi 2 with a mock interface | Wiring access from below |
 | :---: | :---: |
-| [![2020 型材槽口和嵌板剖面](docs/thumbs/r4-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/封箱/槽口剖面与型材下料.png) | [![可更换的箱壁清洁口和法兰](docs/thumbs/r4-port.jpg)](docs/renders/r4-port.png) |
+| [![Redmi 2 with a mock interface](docs/thumbs/r7-phone.jpg)](docs/renders/r7-phone.png) | [![Wiring access from below](docs/thumbs/r7-1.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R7-红米电池仓接线窗/两柱间接线.png) |
 
-## 硬件和软件
+The phone interface is a mock-up. The host app and K4 firmware are unpublished. The G-code in this repository is for printing parts.
 
-| 用途 | 我的选择 | 公开资料 |
+## A clear enclosure made from spare extrusion
+
+I kept the 2020 aluminum extrusion for a separate enclosure. The design uses 5 mm acrylic in nominal 6 mm slots, a removable front panel and a capped side port. The short box is for storage. The [tall cover](docs/renders/r7-high.png) shows the space the loop takes up. I have yet to measure noise reduction.
+
+| Panel seated in a 2020 slot | Removable cleaning port |
+| :---: | :---: |
+| [![Panel seated in a 2020 slot](docs/thumbs/r4-3.jpg)](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r7/CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/封箱/槽口剖面与型材下料.png) | [![Removable cleaning port](docs/thumbs/r4-port.jpg)](docs/renders/r4-port.png) |
+
+The port is reserved for ordinary cleanup with the machine off. A Dyson quick-release adapter would be a separate part. Keep metal chips and machining dust out of household vacuums.
+
+## Parts and software
+
+| Part of the project | What I used or plan to use | Files |
 | --- | --- | --- |
-| 让刻刀移动 | Trinus 原机架、三轴丝杆和工作台 | [机架参考与孔位](docs/development.md#机架与孔位) |
-| 带动刻刀 | 琢美 3000 电磨、225 软轴，夹座和主机座计划用碳纤维增强尼龙 PA6-CF 打印 | [手柄夹座](docs/files.md#r1) · [主机座](docs/files.md#r6) |
-| 控制机器 | 计划由红米 2 显示坐标、发送加工指令，小政 K4 控制三轴运动 | [手机顶座与接线图](docs/files.md#r7) |
-| 封箱和清洁 | 2020 铝型材、亚克力、可换接头，戴森快拆需另配转接头 | [板材图纸与下料清单](docs/files.md#r4) |
-| 建模和切片 | SolidCraft 做装配，Blender 出效果图，AnycubicSlicerNext 给 Kobra X 切片 | [整机和零件文件](docs/files.md) |
-| 检查设计 | 用 Python 估算夹座受力，比较早期软轴走线 | [计算脚本和数据](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r7/CNC-Dremel3000-PA6CF/R2-Z侧挂/计算) |
+| Motion | Original Trinus frame, lead screws, carriage and table | [Frame references](docs/development.md#frame) |
+| Tool | Dremel 3000, 225 flex shaft, PA6-CF clamp and motor holder | [Clamp](docs/files.md#r1) · [New motor mount](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/raw/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Robin-Offset.step?raw=true) |
+| Controls | Redmi 2 with Xiaozheng K4, or MKS Robin Nano V1.2 and TFT35 | [Controller layouts](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/tree/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235) |
+| Enclosure | 2020 extrusion, clear acrylic and replaceable port | [Panel drawings](docs/files.md#r4) |
+| Design | SolidCraft, Blender, Python and AnycubicSlicerNext for Kobra X | [Models and calculations](docs/files.md) |
 
-手机应用和 K4 固件尚未发布。仓库里的 G-code 只用于 3D 打印外壳。
+## Keeping the Trinus as a printer
 
-> **现阶段只适合断电、无刀试装。** [琢美 225 说明书](https://www.dremel.com/storage/en-us/225-02-211625-original%24pdf-120156-en-us.pdf)要求启动时手握手柄，并避免软轴多处弯曲。图中的固定手柄和回弯走线还需要重新设计，不能照图通电试切。清洁口只供停机后做普通清洁，请勿用家用吸尘器吸金属屑或加工粉尘。
+Before I drew the engraver I built a flush touchscreen into the top of the printer. The TF card and USB ports face up. A side fan and grille sit inside the rear enclosure. **[Robin V8](Robin双Z外宽235-V8)** updates the top to 235 mm. Only that outside dimension was measured. Check the column widths and rear holes before printing.
 
-## 起点是给打印机换主板、加触摸屏
+| V8 · Flush TFT35 and rear housing | V8 · Six printable parts on two plates |
+| :---: | :---: |
+| [![Robin top cover and clips](docs/renders/v8-top.png)](Robin双Z外宽235-V8/Robin顶盖与卡扣.png) | [![Kobra X plate layouts](docs/renders/v8-plates.png)](Robin双Z外宽235-V8/KX-六件摆盘.png) |
 
-在想到用它雕刻之前，我先把 MKS Robin TFT35 嵌进两根立柱之间，给 MKS Robin Nano V1.2 做了带风道的后盒。后来做 CNC，机顶那块地方就留给了红米 2。
+[Top only](Robin双Z外宽235-V8/V8-KX只换顶盖.3mf?raw=true) · [Plate 1](Robin双Z外宽235-V8/V8-KX第1盘.3mf?raw=true) · [Plate 2](Robin双Z外宽235-V8/V8-KX第2盘.3mf?raw=true) · [Six-part STEP](Robin双Z外宽235-V8/V8-六件外壳.step?raw=true) · [Earlier V7 build guide in Chinese](KX免支撑摆盘-V7/打印与装配说明.md)
 
-如果你还想继续用它打印，下面是我保留下来的 **V7 打印机方案**。六个外壳零件分两盘，按免支撑方向摆好。
+## Explore the project
 
-| 打印机完整装配 | 第一盘 · 顶盖、后盖、侧片 | 第二盘 · 底壳、屏托、排线槽 |
-| :---: | :---: | :---: |
-| [![打印机 V7 顶屏和整机](docs/thumbs/v7-7.jpg)](KX免支撑摆盘-V7/图片/V7-整机装配.png) | [![Kobra X 第一盘](docs/thumbs/v7-3.jpg)](KX免支撑摆盘-V7/图片/KX-第1盘.png) | [![Kobra X 第二盘](docs/thumbs/v7-4.jpg)](KX免支撑摆盘-V7/图片/KX-第2盘.png) |
+[Gallery](docs/gallery.md) · [Drawings](docs/drawings.md) · [All files](docs/files.md) · [Engineering notes and revisions](docs/development.md) · [Credits and licenses](docs/development.md#credits)
 
-[打印与装配说明](KX免支撑摆盘-V7/打印与装配说明.md) · [下载双盘 3MF](KX免支撑摆盘-V7/KX-V7-双盘完整工程.3mf?raw=true) · [下载六件 STEP](KX免支撑摆盘-V7/V7-六件外壳.step?raw=true)
-
----
-
-**我的其他作品**　[Tenlog D3 双喷头打印机的网页控制台和离线切片器](https://github.com/zhangbo010/KaliOS-Tenlog-D3) · [传送带打印机的触摸屏与固件](https://github.com/zhangbo010/mks-tft70-belt-printui)
-
-[聊聊你的旧机改造](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/issues) · [更多作品](https://github.com/zhangbo010?tab=repositories) · [每一版设计](docs/development.md#迭代快照) · [原始机架模型与署名](docs/development.md#资料来源与许可)
+[Share your conversion](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/issues) · [My Tenlog D3 web console](https://github.com/zhangbo010/KaliOS-Tenlog-D3) · [My belt printer touchscreen](https://github.com/zhangbo010/mks-tft70-belt-printui) · [More of my projects](https://github.com/zhangbo010?tab=repositories)

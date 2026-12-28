@@ -1,30 +1,32 @@
-# Robin Nano V1.2 与 TFT35 · V8 双 Z 外宽 235 mm
+**English** · [简体中文](README.zh-CN.md)
 
-[完整装配](V8-完整装配审核.sc) · [顶盖 SolidCraft](V8-Robin一体顶盖235.sc) · [顶盖 STEP](V8-Robin一体顶盖235.step) · [单件摆盘](V8-KX只换顶盖.3mf) · [柱顶原尺寸图](双Z柱顶外宽235-定位复核.pdf)
+# MKS Robin Nano V1.2 and TFT35 · V8 for a 235 mm span
 
-![顶面、后部接口与扣钩](Robin顶盖与卡扣.png)
+[Assembly](V8-完整装配审核.sc) · [Top in SolidCraft](V8-Robin一体顶盖235.sc) · [Top STEP](V8-Robin一体顶盖235.step) · [Six-part STEP](V8-六件外壳.step) · [Full-size check drawing](双Z柱顶外宽235-定位复核.pdf)
 
-从 V7 复制，外宽从 225 改到实测的 235 mm。以机架中线为 X = 0、柱顶为 Z = 0。单柱 55 mm 暂沿用旧值，左右对称时中心距 180 mm、内侧净宽 125 mm。原尺寸图按 A4 横向、100% 打印，核对 50 mm 标线。
+![Top surface, rear ports and hooks](Robin顶盖与卡扣.png)
 
-## 换顶盖
+I widened the V7 top by 5 mm at each end to match **235 mm across the outside faces**. That is the only measured dimension. With the provisional 55 mm column width, the centers are 180 mm apart and the inner gap is 125 mm. Print the A4 drawing landscape at 100% and check the 50 mm reference before using it.
 
-- 一体顶盖宽 235 mm，前后深 66.98 mm，含扣钩总高 15.6 mm。两侧各加 5 mm，丝杆避让孔、螺钉避让孔和两对扣钩整体随各自立柱外移。丝杆避让中心 X = ±90 mm，四个扣边位置 X = ±67.5 和 ±112.5 mm。
-- 触屏开口、屏幕支柱、屏托和原排线通道沿用 V7，顶盖与触屏显示面在模型中同高，Z = 2.4 mm。屏托宽 114.64 mm，居中后名义单侧间隙为 5.18 mm。主板 TF 和 USB 继续朝上。
-- **后板孔距需要另量。** 按每根柱上原孔相对柱心偏置 20 mm 推算，新底壳采用 140 × 44 mm，孔心 X = ±70，距顶 27、71。235 mm 外宽无法确定四个实孔。若只更换顶盖，可保留原来合孔的后板。打印新版底壳前请先核对孔距。
-- 底壳为 M3 螺钉头增加局部 Ø6.4 避让。左下风扇柱的外径从 4.8 mm 改为 5.1 mm，消除原格栅相切的网格边，孔位和内孔不变。
+## Check the fit
 
-## Kobra X 摆盘
+- The one-piece cover measures 235 × 66.98 mm and is 15.6 mm high including the clips. With X zero at the center, the screw reliefs are at ±90 mm and hook edges at ±67.5 and ±112.5 mm.
+- The screen opening, standoffs, tray and ribbon path carry over from V7. Glass and cover are flush at 2.4 mm above the column tops. The 114.64 mm tray leaves a nominal 5.18 mm on each side. TF and USB face up.
+- **Measure the four rear holes separately.** The new housing assumes 140 × 44 mm between centers, X ±70 mm, 27 and 71 mm down from the top. Keep an existing rear plate if it already fits and you only need the cover.
+- The housing has 6.4 mm screw-head reliefs. The lower left fan post grew from 4.8 to 5.1 mm outside diameter to clear the grille edge. Its bore and location remain unchanged.
 
-![两盘位置](KX-六件摆盘.png)
+## Kobra X print layout
 
-用 0.4 mm 喷嘴、0.20 mm 层高、PETG 关闭支撑试切片。3MF 只存模型和朝向。顶盖的平面贴床，四扣朝上，长边两端距 260 mm 热床边缘各 12.5 mm。
+![Six parts on two Kobra X plates](KX-六件摆盘.png)
 
-| 选用文件 | 零件 | 试切片 |
+Trial slices used PETG, a 0.4 mm nozzle, 0.20 mm layers and supports off. Place the flat face down with the hooks up. The 260 mm bed leaves 12.5 mm at each end. The 3MFs contain geometry and orientation only.
+
+| File | Contents | Trial slice |
 | --- | --- | --- |
-| [只换顶盖](V8-KX只换顶盖.3mf) | 一体顶盖 | 78 层，28.38 g |
-| [第 1 盘](V8-KX第1盘.3mf) | 一体顶盖、后盖、检修侧片 | 80 层，67.26 g |
-| [第 2 盘](V8-KX第2盘.3mf) | 主板底壳、屏托、排线槽 | 139 层，89.84 g |
+| [Top only](V8-KX只换顶盖.3mf) | One-piece cover | 78 layers, 28.38 g |
+| [Plate 1](V8-KX第1盘.3mf) | Top, rear cover and side access panel | 80 layers, 67.26 g |
+| [Plate 2](V8-KX第2盘.3mf) | Board housing, display tray and ribbon duct | 139 layers, 89.84 g |
 
-整套只用第 1、2 盘。合并工程在 AnycubicSlicerNext 2.0.0.7 命令行重载时退出，故交付独立盘。六件 STL 都是封闭实体，完整装配 20 个原生实体无干涉，另做了柱体、排线参考网格及四孔通道检查。尚未实印、试扣或验证散热。双 Z 参考 STL 用于对位，不属于打印件。
+For the full set, print plates 1 and 2 once each. I supplied separate projects because AnycubicSlicerNext 2.0.0.7 exited when reopening a combined project from the command line. The six STLs are closed. The 20 native solids passed static interference checks. Column and ribbon meshes and the four screw paths were checked separately. Leave the column reference STL off the build plate. Printing, clip fit and cooling remain untested.
 
-机架参考来自 [Nando65 的 Trinus virtual machine](https://www.thingiverse.com/thing:3129709)，修改了柱距，沿用 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)。[原 V7 装配说明](../KX免支撑摆盘-V7/打印与装配说明.md)保留旧版尺寸。
+Adapted from [Nando65’s Trinus virtual machine](https://www.thingiverse.com/thing:3129709) under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) with the column spacing changed. The [V7 assembly guide](../KX免支撑摆盘-V7/打印与装配说明.md) uses the earlier width.
