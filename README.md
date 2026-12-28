@@ -2,6 +2,14 @@
 
 拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。琢美 3000 主机通过右 Z 柱侧挂支架承托。
 
+## R3 · 红米 2 上位机与 TFT35 双版同图
+
+[两台并排的 SolidCraft 装配](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-双版同图.sc?raw=true) · [双版完整软轴走线](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-双版长杆走线.sc?raw=true) · [A3 装配图](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf) · [红米 2 顶盖 STEP、摆盘与安装说明](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md)
+
+![A 版保留 Robin TFT35，B 版使用横放的红米 2](CNC-Dremel3000-PA6CF/R3-红米2上位机/双版对照.png)
+
+红米 2 经 Micro-USB OTG 接后置主板，顶盖宽 225 mm。手机界面为离线示意，实物配合和串口通信待验证。两版均限断电无刀试装。
+
 ## R2 · 右柱侧挂与不锈钢雕铣评估
 
 [SolidCraft 侧挂整机](CNC-Dremel3000-PA6CF/R2-Z侧挂/Trinus-3000-右柱收纳.sc?raw=true) · [完整软轴走线](CNC-Dremel3000-PA6CF/R2-Z侧挂/Trinus-3000-软轴走线.sc?raw=true) · [装配与孔位 PDF](CNC-Dremel3000-PA6CF/R2-Z侧挂/图纸/R2-装配孔位与受力.pdf) · [支架 STEP、摆盘与原图](CNC-Dremel3000-PA6CF/R2-Z侧挂/README.md) · [受力分析](CNC-Dremel3000-PA6CF/R2-Z侧挂/受力分析.md)
