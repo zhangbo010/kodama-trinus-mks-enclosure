@@ -1,12 +1,22 @@
 # Trinus CNC · 琢美 3000 软轴夹持座
 
-拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。琢美 3000 主机通过右 Z 柱侧挂支架承托。
+拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。R6 将琢美 3000 主机竖直嵌在右 Z 柱背面，软轴接头朝上。
 
-**设计版本**　[R1 滑块夹座](CNC-Dremel3000-PA6CF/README.md) · [R2 主机侧挂](CNC-Dremel3000-PA6CF/R2-Z侧挂/README.md) · [R3 红米 2 双版](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md) · [R4 原机架封箱](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/README.md) · [R5 型材主框](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/README.md)
+**设计版本**　[R1 滑块夹座](CNC-Dremel3000-PA6CF/README.md) · [R2 主机侧挂](CNC-Dremel3000-PA6CF/R2-Z侧挂/README.md) · [R3 红米 2 双版](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md) · [R4 原机架封箱](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/README.md) · [R5 型材主框](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/README.md) · [R6 柱背嵌座](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/README.md)
 
 保留所有版本。改版时先复制需要修改的源文件，在新文件或新版本目录中编辑，并将图纸、摆盘和导出件另存到对应版本。原件保留在原路径。
 
-## R4 · 当前方案，原机架、原底板，外围 2020 封箱
+## R6 · 原机架，右 Z 柱背嵌主机与上出软轴
+
+[整机 SolidCraft](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-原机架与上出软轴.sc?raw=true) · [安装与剖面图](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-柱背装配与剖面.pdf) · [一体打印座 STEP](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-一体嵌座.step?raw=true) · [3MF 摆盘](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/R6-KX单件摆盘.3mf?raw=true) · [两种封箱与试配说明](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/README.md)
+
+| 机后视角，主机固定在右柱背面 | 一体打印的嵌座 |
+| --- | --- |
+| ![R6 整机](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/后视总装.png) | ![一体嵌座](CNC-Dremel3000-PA6CF/R6-Z柱背嵌式主机座/嵌座.png) |
+
+基于 R4 副本，保留原底板、工作台和 2020 封箱。一件 PA6-CF 嵌座用原柱背孔固定，机尾锥面承重，肩部横栓限位。矮箱仅收纳，高罩图示完整软轴。走线有反向弯曲，固定手柄也不符合 [225 说明书](https://www.dremel.com/storage/en-ca/225-wm-259136-original%24pdf-120156-en-ca.pdf) 的启动要求。仅供断电无刀试配。
+
+## R4 · 原机架、原底板，外围 2020 封箱
 
 [红米 2 单机封箱总装](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/原机架-仅加2020封箱.sc?raw=true) · [长杆高罩总装](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/原机架-2020长杆高罩.sc?raw=true)
 

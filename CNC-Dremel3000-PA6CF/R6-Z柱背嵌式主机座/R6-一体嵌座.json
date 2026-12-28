@@ -1,0 +1,955 @@
+[
+ {
+  "command": "material.create",
+  "params": {
+   "name": "PA6-CF",
+   "density_g_cm3": 1.17,
+   "color": "#353E46"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "SocketDia",
+   "expression": "47.2 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "BackHole",
+   "expression": "3.8 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "SeatTip",
+   "expression": "29.2 mm"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Z rear plate",
+   "operation": "new",
+   "corner": [
+    58,
+    27.5,
+    -131
+   ],
+   "length": 54,
+   "width": 8.0,
+   "height": 115,
+   "body_name": "R6_DropInSocket"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Upper corners",
+   "body": "R6_DropInSocket",
+   "radius": 5,
+   "edges": [
+    [
+     58,
+     31,
+     -16
+    ],
+    [
+     112,
+     31,
+     -16
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Plate edges",
+   "body": "R6_DropInSocket",
+   "distance": 1.5,
+   "edges": [
+    [
+     58,
+     35.5,
+     -90
+    ],
+    [
+     112,
+     35.5,
+     -90
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Spine",
+   "operation": "join",
+   "corner": [
+    72,
+    34,
+    -131
+   ],
+   "length": 26,
+   "width": 26,
+   "height": 96,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Root radii",
+   "body": "R6_DropInSocket",
+   "radius": 1.5,
+   "edges": [
+    [
+     72,
+     35.5,
+     -78
+    ],
+    [
+     98,
+     35.5,
+     -78
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Socket blank",
+   "operation": "join",
+   "base": [
+    85,
+    82,
+    -131
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 60,
+   "height": 96,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Shell roots",
+   "body": "R6_DropInSocket",
+   "radius": 2.5,
+   "edges": [
+    [
+     72,
+     54.963,
+     -89
+    ],
+    [
+     98,
+     54.963,
+     -89
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Rim",
+   "body": "R6_DropInSocket",
+   "distance": 1.4,
+   "edges": [
+    [
+     85,
+     112,
+     -35
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     67,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Shoulder fork section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     71,
+     -40
+    ],
+    [
+     99,
+     -40
+    ],
+    [
+     99,
+     -19
+    ],
+    [
+     105.5,
+     -12.5
+    ],
+    [
+     105.5,
+     26
+    ],
+    [
+     101.5,
+     30
+    ],
+    [
+     68.5,
+     30
+    ],
+    [
+     64.5,
+     26
+    ],
+    [
+     64.5,
+     -12.5
+    ],
+    [
+     71,
+     -19
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Shoulder fork",
+   "operation": "join",
+   "distance": 20,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Rail corners",
+   "body": "R6_DropInSocket",
+   "radius": 1.6,
+   "edges": [
+    [
+     64.5,
+     47,
+     8
+    ],
+    [
+     105.5,
+     47,
+     8
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cone",
+  "params": {
+   "name": "Tail bearing",
+   "operation": "cut",
+   "base": [
+    85,
+    82,
+    -132
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "SeatTip - 1.2 mm",
+   "top_diameter": "SeatTip + 17.28 mm",
+   "height": 15.4,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Drop-in bore",
+   "operation": "cut",
+   "base": [
+    85,
+    82,
+    -116.6
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "SocketDia",
+   "height": 150,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cone",
+  "params": {
+   "name": "Fork lead",
+   "operation": "cut",
+   "base": [
+    85,
+    82,
+    28
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "SocketDia - 1 mm",
+   "top_diameter": "SocketDia + 5 mm",
+   "height": 3,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     90.3,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Hang loop relief section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     59.6,
+     -133
+    ],
+    [
+     104.4,
+     -133
+    ],
+    [
+     104.4,
+     -115
+    ],
+    [
+     98.4,
+     -109
+    ],
+    [
+     65.6,
+     -109
+    ],
+    [
+     59.6,
+     -115
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Hang loop relief",
+   "operation": "cut",
+   "distance": 6.5,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Cable slot",
+   "operation": "cut",
+   "corner": [
+    48,
+    71,
+    -136
+   ],
+   "length": 37,
+   "width": 22,
+   "height": 106,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Slot exits",
+   "body": "R6_DropInSocket",
+   "radius": 1.6,
+   "edges": [
+    [
+     57.09,
+     71,
+     -61
+    ],
+    [
+     57.09,
+     93,
+     -61
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Inner brush channel",
+   "operation": "cut",
+   "corner": [
+    74.8,
+    55.8,
+    -81
+   ],
+   "length": 20.400000000000006,
+   "width": 22.200000000000003,
+   "height": 114,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Shoulder keeper",
+   "operation": "cut",
+   "base": [
+    60,
+    61,
+    22
+   ],
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "diameter": 4.6,
+   "height": 50,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     0,
+     119,
+     0
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Brush and switch port section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     74,
+     -29
+    ],
+    [
+     74,
+     -76
+    ],
+    [
+     78,
+     -80
+    ],
+    [
+     92,
+     -80
+    ],
+    [
+     96,
+     -76
+    ],
+    [
+     96,
+     -29
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Brush and switch port",
+   "operation": "cut",
+   "distance": 22,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     99,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Side airflow section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     72,
+     -118
+    ],
+    [
+     92,
+     -118
+    ],
+    [
+     94,
+     -116
+    ],
+    [
+     94,
+     -81
+    ],
+    [
+     82,
+     -69
+    ],
+    [
+     70,
+     -81
+    ],
+    [
+     70,
+     -116
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Side airflow",
+   "operation": "cut",
+   "distance": 21,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     68,
+     0,
+     0
+    ],
+    "x_dir": [
+     0,
+     1,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Truss relief section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     41,
+     -117
+    ],
+    [
+     47,
+     -123
+    ],
+    [
+     51,
+     -119
+    ],
+    [
+     51,
+     -50
+    ],
+    [
+     46,
+     -45
+    ],
+    [
+     41,
+     -50
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Truss relief",
+   "operation": "cut",
+   "distance": 34,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Z bore 00",
+   "operation": "cut",
+   "base": [
+    65,
+    26.5,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": "BackHole",
+   "height": 10,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Z bore 01",
+   "operation": "cut",
+   "base": [
+    65,
+    26.5,
+    -93
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": "BackHole",
+   "height": 10,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     65,
+     117,
+     -93
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Hex driver port 0 section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     -4.2
+    ],
+    [
+     4.2,
+     0
+    ],
+    [
+     0,
+     4.2
+    ],
+    [
+     -4.2,
+     0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Hex driver port 0",
+   "operation": "cut",
+   "distance": 68,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Z bore 10",
+   "operation": "cut",
+   "base": [
+    105,
+    26.5,
+    -27
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": "BackHole",
+   "height": 10,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Z bore 11",
+   "operation": "cut",
+   "base": [
+    105,
+    26.5,
+    -93
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": "BackHole",
+   "height": 10,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "sketch.create",
+  "params": {
+   "plane": {
+    "origin": [
+     105,
+     117,
+     -93
+    ],
+    "x_dir": [
+     1,
+     0,
+     0
+    ],
+    "y_dir": [
+     0,
+     0,
+     1
+    ]
+   },
+   "name": "Hex driver port 1 section"
+  }
+ },
+ {
+  "command": "sketch.line",
+  "params": {
+   "points": [
+    [
+     0,
+     -4.2
+    ],
+    [
+     4.2,
+     0
+    ],
+    [
+     0,
+     4.2
+    ],
+    [
+     -4.2,
+     0
+    ]
+   ],
+   "closed": true
+  }
+ },
+ {
+  "command": "sketch.finish",
+  "params": {}
+ },
+ {
+  "command": "solid.extrude",
+  "params": {
+   "name": "Hex driver port 1",
+   "operation": "cut",
+   "distance": 68,
+   "targets": [
+    "R6_DropInSocket"
+   ]
+  }
+ },
+ {
+  "command": "material.assign",
+  "params": {
+   "bodies": [
+    "R6_DropInSocket"
+   ],
+   "material": "PA6-CF"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "R6_DropInSocket"
+   ],
+   "color": "#137D87"
+  }
+ }
+]
