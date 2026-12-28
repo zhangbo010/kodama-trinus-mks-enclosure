@@ -2,7 +2,11 @@
 
 拆下原挤出总成和挤出头挂板后，PA6‑CF 一体夹座直接固定在 X 滑块的四孔安装面上。上下两片压盖分别夹持软轴手柄。琢美 3000 主机通过右 Z 柱侧挂支架承托。
 
-## 当前方案 · 原机架、原底板，外围 2020 封箱
+**设计版本**　[R1 滑块夹座](CNC-Dremel3000-PA6CF/README.md) · [R2 主机侧挂](CNC-Dremel3000-PA6CF/R2-Z侧挂/README.md) · [R3 红米 2 双版](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md) · [R4 原机架封箱](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/README.md) · [R5 型材主框](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/README.md)
+
+保留所有版本。改版时先复制需要修改的源文件，在新文件或新版本目录中编辑，并将图纸、摆盘和导出件另存到对应版本。原件保留在原路径。
+
+## R4 · 当前方案，原机架、原底板，外围 2020 封箱
 
 [红米 2 单机封箱总装](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/原机架-仅加2020封箱.sc?raw=true) · [长杆高罩总装](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/原机架-2020长杆高罩.sc?raw=true)
 
@@ -16,7 +20,17 @@
 
 [先切 40 × 50 试片](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/封箱/DXF/00-试配40x50.dxf?raw=true)核对 6 mm 槽口与 5 mm 板厚。[查看嵌槽剖面](CNC-Dremel3000-PA6CF/R4-小政K4与亚克力封箱/封箱/槽口剖面与型材下料.png)
 
-## R3 · 历史方案，红米 2 通过 OTG 连接后盒
+## R5 · 独立方案，3030 承重主框与 2020 槽嵌封箱
+
+[裸机总装](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/R5-3030裸机总装.sc?raw=true) · [短杆封箱](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/R5-2020封箱总装.sc?raw=true) · [长杆高罩](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/R5-长杆软轴与高罩.sc?raw=true) · [四页结构图](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/Trinus-R5-整机结构.pdf) · [结构 STEP、DXF 与下料清单](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/README.md)
+
+| 红米 2 与小政 K4 版裸机 | 3030 主框后视 |
+| --- | --- |
+| ![R5 CNC 裸机](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/裸机总装.png) | ![3030 底框与双 Z 后门架](CNC-Dremel3000-PA6CF/R5-3030主框与2020封箱/3030承重框架.png) |
+
+拆除原打印机底座与打印平台。保留原丝杆轴组和滑块，增加 290 × 350 底框、双 Z 背撑、独立方管托座和 105 × 150 孔阵台。主框使用 10 根 3030，净长 2,415 mm。台面安装孔待滑块实测，限断电无刀试装。
+
+## R3 · 红米 2 通过 OTG 连接后盒
 
 [两台并排的 SolidCraft 装配](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-双版同图.sc?raw=true) · [双版完整软轴走线](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-双版长杆走线.sc?raw=true) · [A3 装配图](CNC-Dremel3000-PA6CF/R3-红米2上位机/Trinus-R3-双版装配图.pdf) · [红米 2 顶盖 STEP、摆盘与安装说明](CNC-Dremel3000-PA6CF/R3-红米2上位机/README.md)
 
