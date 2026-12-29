@@ -64,6 +64,12 @@ The port is reserved for ordinary cleanup with the machine off. A Dyson quick-re
 
 ## Keeping the Trinus as a printer
 
+**[V11 · A deeper cover for the Robin Nano](Robin-V11-25mm/README.md)**
+
+The old cover left 1.2 mm behind the driver heatsinks. V11 adds two cable paths, four tie points and ten exhaust slots. Upgrading from V10 takes one print and four M3×30 screws.
+
+[Print the cover](Robin-V11-25mm/V11-KX-只换主板后盖.3mf?raw=true) · [Wiring layout](Robin-V11-25mm/V11-Routing.png) · [STEP](Robin-V11-25mm/V11-RearCover.step?raw=true)
+
 [V10 lets me remove the screen from above](Robin-V10-235mm-M3). Four M3×10 socket head screws run through the original TFT35 holes into hex nuts in the screen back. The glass sits flush. TF and USB remain accessible from above. The board housing, fan and cable duct all use M3 hardware.
 
 | V10 · 235 mm top | Front right screw and nut |

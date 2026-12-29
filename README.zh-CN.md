@@ -75,6 +75,12 @@
 
 在想到用它雕刻之前，我先把 MKS Robin TFT35 嵌进两根立柱之间，给 MKS Robin Nano V1.2 做了带风道的后盒。后来做 CNC，机顶那块地方就留给了红米 2。
 
+**[V11 · Robin 主板后盖加深 25 mm](Robin-V11-25mm/README.zh-CN.md)**
+
+原来的驱动散热片离后盖只剩 1.2 mm。新版给线束留了两条通道，增加四个扎带座和十个排风孔。V10 用户只需打印后盖，换四颗 M3×30。
+
+[后盖单盘](Robin-V11-25mm/V11-KX-只换主板后盖.3mf?raw=true) · [查看走线](Robin-V11-25mm/V11-Routing.png) · [STEP](Robin-V11-25mm/V11-RearCover.step?raw=true)
+
 [V10 改成从顶面拆屏](Robin-V10-235mm-M3/README.zh-CN.md)。四颗 M3×10 内六角螺钉穿过屏板原孔，锁进背托的六角螺母。触屏与顶面齐平，TF 和 USB 向上插。主板盒、风扇和线槽也统一用 M3。
 
 | V10 · 235 mm 顶屏 | 右前角 · 螺母沉入背托 |

@@ -6,6 +6,22 @@
 
 The .sc files open in SolidCraft. Use STEP for solid exchange. Some STL files are frame references. Slice 3MF files for your machine and material. File names retain the original Chinese so you can match them to the downloaded folders.
 
+## V11
+
+[V11 · A deeper cover for the Robin Nano](../Robin-V11-25mm/README.md)
+
+**SC**　[V11-Assembly.sc](../Robin-V11-25mm/V11-Assembly.sc) · [V11-RearCover.sc](../Robin-V11-25mm/V11-RearCover.sc) · [V11-Routing.sc](../Robin-V11-25mm/V11-Routing.sc) · [V11-Six.sc](../Robin-V11-25mm/V11-Six.sc)
+
+**STEP**　[V11-RearCover.step](../Robin-V11-25mm/V11-RearCover.step) · [V11-Six.step](../Robin-V11-25mm/V11-Six.step)
+
+**3MF**　[V11-KX-全套六件.3mf](../Robin-V11-25mm/V11-KX-全套六件.3mf) · [V11-KX-只换主板后盖.3mf](../Robin-V11-25mm/V11-KX-只换主板后盖.3mf) · [V11-KX-第1盘.3mf](../Robin-V11-25mm/V11-KX-第1盘.3mf) · [V11-KX-第2盘.3mf](../Robin-V11-25mm/V11-KX-第2盘.3mf)
+
+**JSON**　[V11-RearCover.json](../Robin-V11-25mm/V11-RearCover.json) · [V11-Six.json](../Robin-V11-25mm/V11-Six.json)
+
+**PNG**　[V11-Cover.png](../Robin-V11-25mm/V11-Cover.png) · [V11-Inside.png](../Robin-V11-25mm/V11-Inside.png) · [V11-Rear.png](../Robin-V11-25mm/V11-Rear.png) · [V11-Routing.png](../Robin-V11-25mm/V11-Routing.png)
+
+**STL**　[CableDuct.stl](../Robin-V11-25mm/STL/CableDuct.stl) · [DisplayTray.stl](../Robin-V11-25mm/STL/DisplayTray.stl) · [FullWidthTop.stl](../Robin-V11-25mm/STL/FullWidthTop.stl) · [RearChassis.stl](../Robin-V11-25mm/STL/RearChassis.stl) · [RearCover.stl](../Robin-V11-25mm/STL/RearCover.stl) · [RibbonServiceCheek.stl](../Robin-V11-25mm/STL/RibbonServiceCheek.stl)
+
 ## V10
 
 [Four M3 screws from the top, hardware and installation](../Robin-V10-235mm-M3/README.md)

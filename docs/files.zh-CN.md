@@ -6,6 +6,22 @@
 
 [R8.1 双机总装](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/README.zh-CN.md) · [V8 打印机](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/main/Robin双Z外宽235-V8/README.zh-CN.md) · [合并下载](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r8.1/Trinus-235mm-R8.1-V8.zip)
 
+## V11
+
+[V11 · Robin 主板后盖加深 25 mm](../Robin-V11-25mm/README.zh-CN.md)
+
+**SC**　[V11-Assembly.sc](../Robin-V11-25mm/V11-Assembly.sc) · [V11-RearCover.sc](../Robin-V11-25mm/V11-RearCover.sc) · [V11-Routing.sc](../Robin-V11-25mm/V11-Routing.sc) · [V11-Six.sc](../Robin-V11-25mm/V11-Six.sc)
+
+**STEP**　[V11-RearCover.step](../Robin-V11-25mm/V11-RearCover.step) · [V11-Six.step](../Robin-V11-25mm/V11-Six.step)
+
+**3MF**　[V11-KX-全套六件.3mf](../Robin-V11-25mm/V11-KX-全套六件.3mf) · [V11-KX-只换主板后盖.3mf](../Robin-V11-25mm/V11-KX-只换主板后盖.3mf) · [V11-KX-第1盘.3mf](../Robin-V11-25mm/V11-KX-第1盘.3mf) · [V11-KX-第2盘.3mf](../Robin-V11-25mm/V11-KX-第2盘.3mf)
+
+**JSON**　[V11-RearCover.json](../Robin-V11-25mm/V11-RearCover.json) · [V11-Six.json](../Robin-V11-25mm/V11-Six.json)
+
+**PNG**　[V11-Cover.png](../Robin-V11-25mm/V11-Cover.png) · [V11-Inside.png](../Robin-V11-25mm/V11-Inside.png) · [V11-Rear.png](../Robin-V11-25mm/V11-Rear.png) · [V11-Routing.png](../Robin-V11-25mm/V11-Routing.png)
+
+**STL**　[CableDuct.stl](../Robin-V11-25mm/STL/CableDuct.stl) · [DisplayTray.stl](../Robin-V11-25mm/STL/DisplayTray.stl) · [FullWidthTop.stl](../Robin-V11-25mm/STL/FullWidthTop.stl) · [RearChassis.stl](../Robin-V11-25mm/STL/RearChassis.stl) · [RearCover.stl](../Robin-V11-25mm/STL/RearCover.stl) · [RibbonServiceCheek.stl](../Robin-V11-25mm/STL/RibbonServiceCheek.stl)
+
 ## V10
 
 [屏幕顶面四颗 M3，五金和装配说明](../Robin-V10-235mm-M3/README.zh-CN.md)
