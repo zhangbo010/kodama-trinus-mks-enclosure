@@ -18,6 +18,14 @@ The **¥120** in the video is a rough allowance for printed mounting parts and f
 
 > **CAD and unpowered fit checks only.** Remove the cutter and disconnect power. The [Dremel 225 manual](https://www.dremel.com/storage/en-us/225-02-211625-original%24pdf-120156-en-us.pdf) calls for holding the handpiece at startup and avoiding multiple bends. The fixed handpiece and return loop shown here still need redesign before powered testing. Cutting performance, including on stainless steel, has yet to be tested.
 
+## [R9 · Wider handpiece clamp and an annular dust shoe](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/README.md)
+
+Before printing the earlier mount I replaced the split straps with a 37 mm bridge. A removable intake and brush ring surround the tool. CAD and static comparisons are available for unpowered fit checks only.
+
+[![R9](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/mounted.png)](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/README.md)
+
+[Redmi 2](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Redmi2.sc) · [Robin](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Robin.sc) · [STEP](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Parts.step) · [3MF ①](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Clamp-Plate.3mf) · [3MF ②](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Shoe-Plate.3mf)
+
 ## What moves with the carriage?
 
 I removed the entire extruder and its mounting plate in CAD. Two narrow caps hold the 225 handpiece against a printed seat on the original slider. The heavier motor stays on the frame. Its coupling points up, so you can see the whole flexible drive above the machine.

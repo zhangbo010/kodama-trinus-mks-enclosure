@@ -24,6 +24,14 @@
 
 **[看图集](docs/gallery.zh-CN.md) · [翻 18 页图纸](docs/drawings.zh-CN.md) · [下载旧版 R7](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/releases/download/cnc-r7/Trinus-CNC-R7.zip) · [看完整开发记录](docs/development.zh-CN.md)**
 
+## [R9 · 软轴夹座加强与刀端环形吸尘罩](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/README.zh-CN.md)
+
+上一版还没打印，我把两片窄压盖改成连续 37 mm 的整体压桥。刀具周围增加可拆吸口和刷圈。已完成数字试装与静力对比，限断电无刀试配。
+
+[![R9](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/mounted.png)](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/README.zh-CN.md)
+
+[Redmi 2](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Redmi2.sc) · [Robin](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Robin.sc) · [STEP](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Parts.step) · [3MF ①](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Clamp-Plate.3mf) · [3MF ②](CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Shoe-Plate.3mf)
+
 ## 为什么只让雕刻头跟着滑块走？
 
 这台打印机最值得留下的是三轴丝杆。我保留了原机架、底板和工作台，拆掉整个挤出头和挂板，给原来的滑块设计了一个夹座。上下两片压盖一起抱住琢美 225 手柄。

@@ -1,0 +1,2412 @@
+[
+ {
+  "command": "material.create",
+  "params": {
+   "name": "PA6-CF",
+   "density_g_cm3": 1.17,
+   "color": "#3E5158"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "GripDia",
+   "value": 22,
+   "unit": "mm",
+   "comment": "Use only on verified straight barrel over 37 mm"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "PitchX",
+   "value": 45,
+   "unit": "mm",
+   "comment": "Slider bore spacing X"
+  }
+ },
+ {
+  "command": "parameters.add",
+  "params": {
+   "name": "PitchZ",
+   "value": 45,
+   "unit": "mm",
+   "comment": "Slider bore spacing Z"
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Full depth slide seat",
+   "corner": [
+    -30,
+    -122.3,
+    -135
+   ],
+   "length": 60,
+   "width": 30.8,
+   "height": 60,
+   "operation": "new",
+   "body_name": "R9-Saddle"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "R4 seat corners",
+   "body": "R9-Saddle",
+   "radius": 4,
+   "edges": [
+    [
+     -30,
+     -111.5,
+     -135
+    ],
+    [
+     -30,
+     -111.5,
+     -75
+    ],
+    [
+     30,
+     -111.5,
+     -135
+    ],
+    [
+     30,
+     -111.5,
+     -75
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Button side clearance",
+   "base": [
+    0,
+    -123.5,
+    -136
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 30,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Upper taper relief",
+   "base": [
+    0,
+    -123.5,
+    -86.5
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 30,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "37 mm continuous saddle",
+   "base": [
+    0,
+    -123.5,
+    -124
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "GripDia",
+   "height": 38,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 carriage M3",
+   "base": [
+    "-PitchX/2",
+    -123.5,
+    "-105 mm - PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 33,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 9.8 mm bearing land",
+   "base": [
+    "-PitchX/2",
+    -123.5,
+    "-105 mm - PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7.4,
+   "height": 22.2,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 carriage M3",
+   "base": [
+    "-PitchX/2",
+    -123.5,
+    "-105 mm + PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 33,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 9.8 mm bearing land",
+   "base": [
+    "-PitchX/2",
+    -123.5,
+    "-105 mm + PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7.4,
+   "height": 22.2,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 carriage M3",
+   "base": [
+    "PitchX/2",
+    -123.5,
+    "-105 mm - PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 33,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 9.8 mm bearing land",
+   "base": [
+    "PitchX/2",
+    -123.5,
+    "-105 mm - PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7.4,
+   "height": 22.2,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 carriage M3",
+   "base": [
+    "PitchX/2",
+    -123.5,
+    "-105 mm + PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 3.6,
+   "height": 33,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 9.8 mm bearing land",
+   "base": [
+    "PitchX/2",
+    -123.5,
+    "-105 mm + PitchZ/2"
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 7.4,
+   "height": 22.2,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 shoe M4 tap drill",
+   "base": [
+    -15,
+    -102.5,
+    -136
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.3,
+   "height": 11.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 shoe M4 tap drill",
+   "base": [
+    15,
+    -102.5,
+    -136
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.3,
+   "height": 11.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "One piece front bridge",
+   "corner": [
+    -28,
+    -146.5,
+    -123.5
+   ],
+   "length": 56,
+   "width": 21.8,
+   "height": 37,
+   "operation": "new",
+   "body_name": "R9-Bridge"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "R4 bridge corners",
+   "body": "R9-Bridge",
+   "radius": 4,
+   "edges": [
+    [
+     -28,
+     -133.5,
+     -123.5
+    ],
+    [
+     -28,
+     -133.5,
+     -86.5
+    ],
+    [
+     28,
+     -133.5,
+     -123.5
+    ],
+    [
+     28,
+     -133.5,
+     -86.5
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Matched 37 mm clamp",
+   "base": [
+    0,
+    -123.5,
+    -125
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": "GripDia",
+   "height": 40,
+   "operation": "cut",
+   "targets": [
+    "R9-Bridge"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 M4 rear clearance",
+   "base": [
+    -20,
+    -123.0,
+    -117.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 32.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "1 captive square nut",
+   "corner": [
+    -23.7,
+    -95.9,
+    -121.2
+   ],
+   "length": 7.4,
+   "width": 5,
+   "height": 7.4,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 M4 front clearance",
+   "base": [
+    -20,
+    -147.5,
+    -117.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 24,
+   "operation": "cut",
+   "targets": [
+    "R9-Bridge"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 M4 rear clearance",
+   "base": [
+    -20,
+    -123.0,
+    -92.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 32.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "2 captive square nut",
+   "corner": [
+    -23.7,
+    -95.9,
+    -96.2
+   ],
+   "length": 7.4,
+   "width": 5,
+   "height": 7.4,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 M4 front clearance",
+   "base": [
+    -20,
+    -147.5,
+    -92.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 24,
+   "operation": "cut",
+   "targets": [
+    "R9-Bridge"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 M4 rear clearance",
+   "base": [
+    20,
+    -123.0,
+    -117.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 32.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "3 captive square nut",
+   "corner": [
+    16.3,
+    -95.9,
+    -121.2
+   ],
+   "length": 7.4,
+   "width": 5,
+   "height": 7.4,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 M4 front clearance",
+   "base": [
+    20,
+    -147.5,
+    -117.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 24,
+   "operation": "cut",
+   "targets": [
+    "R9-Bridge"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 M4 rear clearance",
+   "base": [
+    20,
+    -123.0,
+    -92.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 32.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "4 captive square nut",
+   "corner": [
+    16.3,
+    -95.9,
+    -96.2
+   ],
+   "length": 7.4,
+   "width": 5,
+   "height": 7.4,
+   "operation": "cut",
+   "targets": [
+    "R9-Saddle"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 M4 front clearance",
+   "base": [
+    20,
+    -147.5,
+    -92.5
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "diameter": 4.5,
+   "height": 24,
+   "operation": "cut",
+   "targets": [
+    "R9-Bridge"
+   ]
+  }
+ },
+ {
+  "command": "material.assign",
+  "params": {
+   "bodies": [
+    "R9-Saddle",
+    "R9-Bridge"
+   ],
+   "material": "PA6-CF"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "R9-Saddle"
+   ],
+   "color": "#385968",
+   "opacity": 1
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "R9-Bridge"
+   ],
+   "color": "#198077",
+   "opacity": 1
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Top face of dust shoe",
+   "corner": [
+    -31.5,
+    -198.5,
+    -173
+   ],
+   "length": 63,
+   "width": 106,
+   "height": 26,
+   "operation": "new",
+   "body_name": "R9-Plenum"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Top face of dust shoe radii",
+   "body": "R9-Plenum",
+   "radius": 9,
+   "edges": [
+    [
+     -31.5,
+     -198.5,
+     -160.52
+    ],
+    [
+     -31.5,
+     -92.5,
+     -160.52
+    ],
+    [
+     31.5,
+     -198.5,
+     -160.52
+    ],
+    [
+     31.5,
+     -92.5,
+     -160.52
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Open collection chamber",
+   "corner": [
+    -28.3,
+    -195.3,
+    -174
+   ],
+   "length": 56.6,
+   "width": 99.6,
+   "height": 23,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Open collection chamber radii",
+   "body": "R9-Plenum",
+   "radius": 5.8,
+   "edges": [
+    [
+     -28.3,
+     -195.3,
+     -162.96
+    ],
+    [
+     -28.3,
+     -95.7,
+     -162.96
+    ],
+    [
+     28.3,
+     -195.3,
+     -162.96
+    ],
+    [
+     28.3,
+     -95.7,
+     -162.96
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Collet separation sleeve",
+   "base": [
+    0,
+    -123.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 25,
+   "height": 22.4,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Noncontact bore",
+   "base": [
+    0,
+    -123.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 20,
+   "height": 28,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Extraction throat",
+   "base": [
+    0,
+    -174.5,
+    -152
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 26,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 M4 detachable mount",
+   "base": [
+    -15,
+    -102.5,
+    -152
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.5,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 M4 detachable mount",
+   "base": [
+    15,
+    -102.5,
+    -152
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 4.5,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 intake land",
+   "base": [
+    -25,
+    -101.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9.8,
+   "height": 22.25,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 intake M3 pilot",
+   "base": [
+    -25,
+    -101.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 intake land",
+   "base": [
+    -25,
+    -143.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9.8,
+   "height": 22.25,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 intake M3 pilot",
+   "base": [
+    -25,
+    -143.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 intake land",
+   "base": [
+    -25,
+    -189.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9.8,
+   "height": 22.25,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 intake M3 pilot",
+   "base": [
+    -25,
+    -189.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 intake land",
+   "base": [
+    25,
+    -101.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9.8,
+   "height": 22.25,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 intake M3 pilot",
+   "base": [
+    25,
+    -101.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "5 intake land",
+   "base": [
+    25,
+    -143.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9.8,
+   "height": 22.25,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "5 intake M3 pilot",
+   "base": [
+    25,
+    -143.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "6 intake land",
+   "base": [
+    25,
+    -189.5,
+    -173
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9.8,
+   "height": 22.25,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "6 intake M3 pilot",
+   "base": [
+    25,
+    -189.5,
+    -174
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 hose flange land",
+   "base": [
+    -18,
+    -188.5,
+    -158
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9,
+   "height": 7.2,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 flange M3 pilot",
+   "base": [
+    -18,
+    -188.5,
+    -158.4
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 hose flange land",
+   "base": [
+    -18,
+    -160.5,
+    -158
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9,
+   "height": 7.2,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 flange M3 pilot",
+   "base": [
+    -18,
+    -160.5,
+    -158.4
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 hose flange land",
+   "base": [
+    18,
+    -188.5,
+    -158
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9,
+   "height": 7.2,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 flange M3 pilot",
+   "base": [
+    18,
+    -188.5,
+    -158.4
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 hose flange land",
+   "base": [
+    18,
+    -160.5,
+    -158
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 9,
+   "height": 7.2,
+   "operation": "join",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 flange M3 pilot",
+   "base": [
+    18,
+    -160.5,
+    -158.4
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 2.5,
+   "height": 12,
+   "operation": "cut",
+   "targets": [
+    "R9-Plenum"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Removable annular inlet",
+   "corner": [
+    -31.5,
+    -198.5,
+    -176.6
+   ],
+   "length": 63,
+   "width": 106,
+   "height": 3.6,
+   "operation": "new",
+   "body_name": "R9-Inlet"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Removable annular inlet radii",
+   "body": "R9-Inlet",
+   "radius": 9,
+   "edges": [
+    [
+     -31.5,
+     -198.5,
+     -174.872
+    ],
+    [
+     -31.5,
+     -92.5,
+     -174.872
+    ],
+    [
+     31.5,
+     -198.5,
+     -174.872
+    ],
+    [
+     31.5,
+     -92.5,
+     -174.872
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "360 degree 5.5 radial slot",
+   "base": [
+    0,
+    -123.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 36,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 M3 head seat",
+   "base": [
+    -25,
+    -101.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.6,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "1 bridge A",
+   "corner": [
+    -26.7,
+    -104.3,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 5.6,
+   "height": 0.3,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "1 bridge B",
+   "corner": [
+    -26.7,
+    -103.2,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 M3 clearance",
+   "base": [
+    -25,
+    -101.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 M3 head seat",
+   "base": [
+    -25,
+    -143.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.6,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "2 bridge A",
+   "corner": [
+    -26.7,
+    -146.3,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 5.6,
+   "height": 0.3,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "2 bridge B",
+   "corner": [
+    -26.7,
+    -145.2,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 M3 clearance",
+   "base": [
+    -25,
+    -143.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 M3 head seat",
+   "base": [
+    -25,
+    -189.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.6,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "3 bridge A",
+   "corner": [
+    -26.7,
+    -192.3,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 5.6,
+   "height": 0.3,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "3 bridge B",
+   "corner": [
+    -26.7,
+    -191.2,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 M3 clearance",
+   "base": [
+    -25,
+    -189.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 M3 head seat",
+   "base": [
+    25,
+    -101.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.6,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "4 bridge A",
+   "corner": [
+    23.3,
+    -104.3,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 5.6,
+   "height": 0.3,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "4 bridge B",
+   "corner": [
+    23.3,
+    -103.2,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 M3 clearance",
+   "base": [
+    25,
+    -101.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "5 M3 head seat",
+   "base": [
+    25,
+    -143.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.6,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "5 bridge A",
+   "corner": [
+    23.3,
+    -146.3,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 5.6,
+   "height": 0.3,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "5 bridge B",
+   "corner": [
+    23.3,
+    -145.2,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "5 M3 clearance",
+   "base": [
+    25,
+    -143.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "6 M3 head seat",
+   "base": [
+    25,
+    -189.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 6.6,
+   "height": 2,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "6 bridge A",
+   "corner": [
+    23.3,
+    -192.3,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 5.6,
+   "height": 0.3,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "6 bridge B",
+   "corner": [
+    23.3,
+    -191.2,
+    -175.1
+   ],
+   "length": 3.4,
+   "width": 3.4,
+   "height": 0.5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "6 M3 clearance",
+   "base": [
+    25,
+    -189.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.4,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 1 hole 1",
+   "base": [
+    20.6,
+    -123.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 1 hole 2",
+   "base": [
+    27.25,
+    -123.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 2 hole 1",
+   "base": [
+    10.3,
+    -105.65988,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 2 hole 2",
+   "base": [
+    13.625,
+    -99.90081,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 3 hole 1",
+   "base": [
+    -10.3,
+    -105.65988,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 3 hole 2",
+   "base": [
+    -13.625,
+    -99.90081,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 4 hole 1",
+   "base": [
+    -20.6,
+    -123.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 4 hole 2",
+   "base": [
+    -27.25,
+    -123.5,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 5 hole 1",
+   "base": [
+    -10.3,
+    -141.34012,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 5 hole 2",
+   "base": [
+    -13.625,
+    -147.09919,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 6 hole 1",
+   "base": [
+    10.3,
+    -141.34012,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Skirt lacing pair 6 hole 2",
+   "base": [
+    13.625,
+    -147.09919,
+    -177
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 1.8,
+   "height": 5,
+   "operation": "cut",
+   "targets": [
+    "R9-Inlet"
+   ]
+  }
+ },
+ {
+  "command": "solid.box",
+  "params": {
+   "name": "Replaceable hose base",
+   "corner": [
+    -23,
+    -195.5,
+    -147
+   ],
+   "length": 46,
+   "width": 42,
+   "height": 4,
+   "operation": "new",
+   "body_name": "R9-Spigot"
+  }
+ },
+ {
+  "command": "solid.fillet",
+  "params": {
+   "name": "Replaceable hose base radii",
+   "body": "R9-Spigot",
+   "radius": 5,
+   "edges": [
+    [
+     -23,
+     -195.5,
+     -145.08
+    ],
+    [
+     -23,
+     -153.5,
+     -145.08
+    ],
+    [
+     23,
+     -195.5,
+     -145.08
+    ],
+    [
+     23,
+     -153.5,
+     -145.08
+    ]
+   ],
+   "tangent_chain": false
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Hose stem",
+   "base": [
+    0,
+    -174.5,
+    -143.2
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 32,
+   "height": 23.2,
+   "operation": "join",
+   "targets": [
+    "R9-Spigot"
+   ]
+  }
+ },
+ {
+  "command": "solid.chamfer",
+  "params": {
+   "name": "Hose lead in",
+   "body": "R9-Spigot",
+   "distance": 0.8,
+   "edges": [
+    [
+     16,
+     -174.5,
+     -120
+    ]
+   ],
+   "tangent_chain": true
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "Through air passage",
+   "base": [
+    0,
+    -174.5,
+    -148
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 26,
+   "height": 29,
+   "operation": "cut",
+   "targets": [
+    "R9-Spigot"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "1 flange M3 clearance",
+   "base": [
+    -18,
+    -188.5,
+    -148
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.5,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Spigot"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "2 flange M3 clearance",
+   "base": [
+    -18,
+    -160.5,
+    -148
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.5,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Spigot"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "3 flange M3 clearance",
+   "base": [
+    18,
+    -188.5,
+    -148
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.5,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Spigot"
+   ]
+  }
+ },
+ {
+  "command": "solid.cylinder",
+  "params": {
+   "name": "4 flange M3 clearance",
+   "base": [
+    18,
+    -160.5,
+    -148
+   ],
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "diameter": 3.5,
+   "height": 6,
+   "operation": "cut",
+   "targets": [
+    "R9-Spigot"
+   ]
+  }
+ },
+ {
+  "command": "material.assign",
+  "params": {
+   "bodies": [
+    "R9-Plenum",
+    "R9-Inlet",
+    "R9-Spigot"
+   ],
+   "material": "PA6-CF"
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "R9-Plenum"
+   ],
+   "color": "#405C70",
+   "opacity": 1
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "R9-Inlet"
+   ],
+   "color": "#DB8534",
+   "opacity": 1
+  }
+ },
+ {
+  "command": "appearance.assign",
+  "params": {
+   "bodies": [
+    "R9-Spigot"
+   ],
+   "color": "#388383",
+   "opacity": 1
+  }
+ }
+]

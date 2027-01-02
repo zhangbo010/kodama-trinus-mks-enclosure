@@ -6,6 +6,26 @@
 
 The .sc files open in SolidCraft. Use STEP for solid exchange. Some STL files are frame references. Slice 3MF files for your machine and material. File names retain the original Chinese so you can match them to the downloaded folders.
 
+## R9
+
+[R9 · Wider handpiece clamp and an annular dust shoe](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/README.md)
+
+**SC**　[R9-Clamp.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Clamp.sc) · [R9-Flow.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Flow.sc) · [R9-Head.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Head.sc) · [R9-Parts.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Parts.sc) · [R9-Redmi2.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Redmi2.sc) · [R9-Robin.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Robin.sc) · [R9-Shoe.sc](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Shoe.sc)
+
+**STEP**　[R9-Clamp.step](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Clamp.step) · [R9-Parts.step](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Parts.step) · [R9-Shoe.step](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Shoe.step)
+
+**3MF**　[R9-Clamp-Plate.3mf](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Clamp-Plate.3mf) · [R9-Shoe-Plate.3mf](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Shoe-Plate.3mf)
+
+**STL**　[R9-Bridge.stl](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/STL/R9-Bridge.stl) · [R9-Inlet.stl](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/STL/R9-Inlet.stl) · [R9-Plenum.stl](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/STL/R9-Plenum.stl) · [R9-Saddle.stl](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/STL/R9-Saddle.stl) · [R9-Spigot.stl](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/STL/R9-Spigot.stl)
+
+**JSON**　[R9-Parts.json](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/R9-Parts.json)
+
+**PNG**　[flow.png](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/flow.png) · [head.png](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/head.png) · [intake.png](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/intake.png) · [mounted.png](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/mounted.png)
+
+**CSV**　[R8.csv](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/analysis/R8.csv) · [R9.csv](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/analysis/R9.csv)
+
+**PY**　[compare.py](../CNC-Dremel3000-PA6CF/R9-加强夹座与环吸罩/analysis/compare.py)
+
 ## R8.1
 
 **SC**　[R8-原机架与上出软轴.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-原机架与上出软轴.sc) · [R8-双版同图-外宽235.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-双版同图-外宽235.sc) · [R8-接线窗顶座与四压角.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-接线窗顶座与四压角.sc) · [R8-矮箱收纳.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-矮箱收纳.sc) · [R8-红米2电池仓接线检查.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-红米2电池仓接线检查.sc) · [R8-高罩完整走线.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8-高罩完整走线.sc) · [R8.1-Redmi2.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Redmi2.sc) · [R8.1-Robin-Offset.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Robin-Offset.sc) · [R8.1-Robin.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-Robin.sc) · [R8.1-双版完整软轴总装.sc](https://github.com/zhangbo010/kodama-trinus-mks-enclosure/blob/cnc-r8.1/CNC-Dremel3000-PA6CF/R8-双Z外宽235/R8.1-双版完整软轴总装.sc)
